@@ -4,8 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Van Duyse family history</title>
-<meta name="description" content="The Van Duyse family tree: ancestors from Flanders, Hainaut and northern France, each fact with its source, with photographs and stories. Relatives are invited to add to it.">
-<link rel="canonical" href="https://vanduyse.org/">
+<meta name="description" content="The Van Duyse family tree: 5086 ancestors and relatives from Flanders, Hainaut and northern France over 31 generations. A fact checked against a record carries its source and a link to it. With photographs and stories; relatives are invited to add to it.">
+<link rel="canonical" href="https://vanduyse.org/"><link rel="alternate" hreflang="en" href="https://vanduyse.org/"><link rel="alternate" hreflang="nl" href="https://vanduyse.org/nl/"><link rel="alternate" hreflang="x-default" href="https://vanduyse.org/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Van Duyse family history"><meta property="og:title" content="Van Duyse family history"><meta property="og:description" content="The Van Duyse family tree: 5086 ancestors and relatives from Flanders, Hainaut and northern France over 31 generations. A fact checked against a record carries its source and a link to it. With photographs and stories; relatives are invited to add to it."><meta property="og:url" content="https://vanduyse.org/"><meta property="og:image" content="https://vanduyse.org/img/kasteel-van-duyse-park.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Van Duyse family history","url":"https://vanduyse.org/","description":"The Van Duyse family tree: 5086 ancestors and relatives from Flanders, Hainaut and northern France over 31 generations. A fact checked against a record carries its source and a link to it. With photographs and stories; relatives are invited to add to it.","inLanguage":["en","fr","nl"],"publisher":{"@type":"Person","name":"Gregory van Duyse"}}</script>
 <meta name="claude:search" content="A family history site built around a family tree. The home page is a fan chart of ancestors in four colored branches; each person has a page with a small family tree, a short life summary, a timeline, notes from the records, sources with links to the original records, and an invitation to send photographs, stories or corrections. Petrol blue and linen, in English or French. A genealogy website or online family tree.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
@@ -114,11 +116,11 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:.84rem;col
     <a class="brand" href="#home">Van Duyse family history</a>
     <span class="chip" id="preview" hidden>Preview</span>
     <input class="search" id="q" type="search" autocomplete="off" aria-label="Search a name">
-    <div class="lang" role="group" aria-label="Language"><button id="l-en" type="button">EN</button><button id="l-fr" type="button">FR</button></div>
+    <div class="lang" role="group" aria-label="Language"><button id="l-en" type="button">EN</button><button id="l-fr" type="button">FR</button><button id="l-nl" type="button">NL</button></div>
   </div>
   <nav class="tabs" id="tabs" aria-label="Sections"></nav>
 </div></header>
-<div class="wrap"><main id="main"><p class="muted" id="loading">Loading the family tree.</p></main></div>
+<div class="wrap"><main id="main"><div id="loading"><h1>Van Duyse family history</h1><p class="lead">The Van Duyse family tree: 5086 ancestors and relatives from Flanders, Hainaut and northern France over 31 generations. A fact checked against a record carries its source and a link to it. With photographs and stories; relatives are invited to add to it. Living people are not shown.</p><p><a href="/people/">All people, by family name</a> · <a href="/stories/">Stories</a></p><p>The largest families: <a href="/names/lippens/">Lippens</a>, <a href="/names/crepon/">Crepon</a>, <a href="/names/de-lovinfosse/">de Lovinfosse</a>, <a href="/names/van-duyse/">van Duyse</a>, <a href="/names/godu/">Godu</a>, <a href="/names/coppee/">Coppée</a>, <a href="/names/de-frahan/">de Frahan</a>, <a href="/names/blanchaert/">Blanchaert</a>, <a href="/names/wante/">Wante</a>, <a href="/names/de-crepon/">De Crepon</a>, <a href="/names/van-dievoet/">van Dievoet</a>, <a href="/names/roos/">Roos</a>, <a href="/names/renson/">Renson</a>, <a href="/names/de-ruddere/">de Ruddere</a>.</p><p class="muted">Loading the family tree.</p></div></main></div>
 <footer><div class="wrap" id="foot"></div></footer>
 <script>
 const T={en:{home:'Tree',line:'All generations',surnames:'Names',places:'Places',stories:'Stories',share:'Share',about:'About',
@@ -131,7 +133,7 @@ const T={en:{home:'Tree',line:'All generations',surnames:'Names',places:'Places'
  also:'Also written',nodate:'no date',found:'found',none:'Nobody matches. Try a surname alone, or a year.',more:'more: narrow the search',
  pplace:'People with an event here',psur:'People named',show:'show',story:'Life story',notes:'From the records',brief:'In brief',
  treefrom:'Ancestors of',seeanc:'See all ancestors',desc:'Descendants',page:'Open the page',
- livingnote:'Living people are not shown.',built:'Updated',
+ livingnote:'Living people are not shown.',built:'Updated',plain:'All people, A to Z',
  helpT:'Do you know more?',helpP:'A photograph, a letter, a prayer card, a memory, a correction: one message can fill a gap that no archive can. Everything received is credited to the person who sent it.',
  helpFor:n=>'Do you know more about '+n+'?',write:'Write to',copy:'Copy the address',copied:'Copied',mailto:'Open in your mail program',
  wanted:'What we are looking for',lang3:'You can write in English, French or Dutch.',
@@ -159,7 +161,7 @@ fr:{home:'Arbre',line:'Toutes les générations',surnames:'Noms',places:'Lieux',
  also:'Écrit aussi',nodate:'sans date',found:'trouvés',none:'Aucun résultat. Essayez un nom de famille seul, ou une année.',more:'de plus : précisez la recherche',
  pplace:'Personnes ayant un événement ici',psur:'Personnes nommées',show:'afficher',story:'Récit de vie',notes:'Dans les actes',brief:'En bref',
  treefrom:'Ancêtres de',seeanc:'Voir tous les ancêtres',desc:'Descendants',page:'Ouvrir la page',
- livingnote:'Les personnes vivantes ne sont pas affichées.',built:'Mis à jour le',
+ livingnote:'Les personnes vivantes ne sont pas affichées.',built:'Mis à jour le',plain:'Toutes les personnes, de A à Z',
  helpT:'Vous en savez plus ?',helpP:'Une photographie, une lettre, un souvenir pieux, un souvenir de famille, une correction : un seul message peut combler un vide qu’aucun dépôt d’archives ne comblera. Tout ce qui est reçu est crédité à la personne qui l’envoie.',
  helpFor:n=>'Vous en savez plus sur '+n+' ?',write:'Écrire à',copy:'Copier l’adresse',copied:'Copié',mailto:'Ouvrir dans votre messagerie',
  wanted:'Ce que nous cherchons',lang3:'Vous pouvez écrire en français, en anglais ou en néerlandais.',
@@ -171,12 +173,40 @@ fr:{home:'Arbre',line:'Toutes les générations',surnames:'Noms',places:'Lieux',
  a3:'Les images des actes ne sont pas copiées ici. Chacune renvoie au dépôt d’archives ou à FamilySearch, où elle se consulte dans son registre.',
  a4:'Les personnes vivantes sont exclues : toute personne sans décès connu née en 1926 ou après, et toute personne sans dates qu’on ne peut situer avant.',
  k:{BIRT:'Naissance',CHR:'Baptême',BAPM:'Baptême',DEAT:'Décès',BURI:'Inhumation',CREM:'Crémation',OCCU:'Profession',RESI:'Domicile',CENS:'Recensement',EVEN:'Événement',EMIG:'Émigration',IMMI:'Immigration',NATU:'Naturalisation',EDUC:'Études',RELI:'Religion',NATI:'Nationalité',TITL:'Titre',CONF:'Confirmation',PROB:'Succession',WILL:'Testament',MILI:'Service militaire',_MILT:'Service militaire',GRAD:'Diplôme',RETI:'Retraite',DSCR:'Description',MARR:'Mariage',MARB:'Bans',MARC:'Contrat de mariage',MARL:'Licence de mariage',ENGA:'Fiançailles',DIV:'Divorce',NAME:'Nom',SEX:'Sexe',PLAC:'Lieu',DATE:'Date',INDI:'Ajout',FAM:'Famille',PARENTS:'Parents',_FSFTID:'FamilySearch'},
- tl:{withp:' avec ',childb:'Naissance d’un enfant, ',childc:'Baptême d’un enfant, ',childd:'Décès d’un enfant, ',spoused:'Décès du conjoint, ',fatherd:'Décès du père, ',motherd:'Décès de la mère, ',age:'à '},
+ tl:{withp:' avec ',childb:'Naissance d’un enfant, ',childc:'Baptême d’un enfant, ',childd:'Décès d’un enfant, ',spoused:'Décès du conjoint, ',fatherd:'Décès du père, ',motherd:'Décès de la mère, ',age:'à ',yrs:' ans'},
  q:{ABT:'vers ',EST:'vers ',CAL:'vers ',BEF:'avant ',AFT:'après ',bet:'entre ',and:' et ',from:'de ',to:' à '},
  m:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
  bio:{born:(n,w,pl,s)=>n+' est né'+(s==='F'?'e':'')+w+pl,bap:(n,w,pl,s)=>n+' a été baptisé'+(s==='F'?'e':'')+w+pl,child:(s,f,m)=>', '+(s==='F'?'fille':s==='M'?'fils':'enfant')+' de '+[f,m].filter(Boolean).join(' et de '),
   mar:(s,sp,w,pl)=>(s==='F'?'Elle':'Il')+' a épousé '+sp+w+pl+'.',kids:n=>'On lui connaît '+n+(n>1?' enfants.':' enfant.'),
-  died:(s,w,pl,a)=>(s==='F'?'Elle est morte':'Il est mort')+w+pl+(a?', à '+a+' ans':'')+'.',on:'le ',inn:'en ',at:' à '}}};
+  died:(s,w,pl,a)=>(s==='F'?'Elle est morte':'Il est mort')+w+pl+(a?', à '+a+' ans':'')+'.',on:'le ',inn:'en ',at:' à '}},
+nl:{home:'Stamboom',line:'Alle generaties',surnames:'Namen',places:'Plaatsen',stories:'Verhalen',share:'Delen',about:'Over',
+ search:'Zoek een naam, een jaar',h1:'Vier families, één stamboom',
+ intro:'De familie Van Duyse en de lijnen daarachter, uit Vlaanderen, Henegouwen en Noord-Frankrijk. Kies iemand in de waaier om zijn of haar pagina te openen. Een gekleurd vak betekent dat minstens één feit over die persoon in een akte is nagekeken.',
+ center:['Onze familie','vandaag'],branch:'tak',proved:'nagekeken in een akte',unproved:'uit een oudere stamboom, nog niet nagekeken',
+ allstories:'Verhalen',albums:'Uit de familiealbums',photos:'Foto’s',recent:'Onlangs toegevoegd of verbeterd',timeline:'Tijdlijn',family:'Stamboom',father:'Vader',mother:'Moeder',unknownp:'nog niet bekend',
+ facts:'Feiten en hun bronnen',nosrc:'Nog geen bron. Dit komt uit een oudere familiestamboom en moet nog in een akte worden nagekeken.',
+ online:'Bekijk de akte online',text:'Wat de akte zegt',recs:'Akten om online te bekijken',fs:'Op FamilySearch',anc:'Rechtstreekse voorouder',gen:'Generatie',
+ also:'Ook geschreven',nodate:'geen datum',found:'gevonden',none:'Niemand gevonden. Probeer alleen een familienaam, of een jaar.',more:'meer: verfijn de zoekopdracht',
+ pplace:'Personen met een gebeurtenis hier',psur:'Personen met de naam',show:'toon',story:'Levensverhaal',notes:'Uit de akten',brief:'In het kort',
+ treefrom:'Voorouders van',seeanc:'Bekijk alle voorouders',desc:'Nakomelingen',page:'Open de pagina',
+ livingnote:'Levende personen worden niet getoond.',built:'Bijgewerkt op',plain:'Alle personen, van A tot Z',
+ helpT:'Weet u meer?',helpP:'Een foto, een brief, een bidprentje, een herinnering, een verbetering: één bericht kan een leemte vullen die geen enkel archief kan vullen. Alles wat binnenkomt wordt vermeld op naam van wie het stuurde.',
+ helpFor:n=>'Weet u meer over '+n+'?',write:'Schrijf naar',copy:'Kopieer het adres',copied:'Gekopieerd',mailto:'Open in uw mailprogramma',
+ wanted:'Wat we zoeken',lang3:'U kunt in het Nederlands, Frans of Engels schrijven.',
+ s1:'Deze stamboom is een familiewerk. Veel van wat hier staat komt van verwanten en heemkundigen die deelden wat ze hadden.',
+ s2:'Wat het meest helpt: foto’s met de namen erop, bidprentjes en doodsbrieven, brieven, familiepapieren, verhalen die u werden verteld, en verbeteringen wanneer hier iets fout staat.',
+ s3:'Stuur een scan of een foto genomen met de telefoon, en zeg wie erop staat en waar ze vandaan komt. Ze wordt met de akten vergeleken, toegevoegd bij de persoon bij wie ze hoort, en op uw naam vermeld. Over levende personen wordt niets gepubliceerd.',
+ a1:'Deze site wordt gemaakt uit één onderzoeksbestand dat de familie bijhoudt. Niets wordt twee keer getypt: wanneer een akte wordt gelezen en de stamboom verbeterd, verandert de pagina mee.',
+ a2:'Een gevuld bolletje of een gekleurd vak betekent dat het feit steunt op een akte die gelezen is: een akte van de burgerlijke stand, een inschrijving in een parochieregister, een notariële akte. Een leeg bolletje betekent dat de waarde uit een oudere familiestamboom komt en nog niet is nagekeken.',
+ a3:'Beelden van akten worden hier niet gekopieerd. Elk beeld verwijst naar het archief of naar FamilySearch, waar het in zijn register te zien is.',
+ a4:'Levende personen zijn weggelaten: iedereen zonder bekend overlijden die in 1926 of later geboren is, en iedereen zonder datums die niet vóór die tijd te plaatsen is.',
+ k:{BIRT:'Geboorte',CHR:'Doop',BAPM:'Doop',DEAT:'Overlijden',BURI:'Begrafenis',CREM:'Crematie',OCCU:'Beroep',RESI:'Woonplaats',CENS:'Volkstelling',EVEN:'Gebeurtenis',EMIG:'Emigratie',IMMI:'Immigratie',NATU:'Naturalisatie',EDUC:'Opleiding',RELI:'Godsdienst',NATI:'Nationaliteit',TITL:'Titel',CONF:'Vormsel',PROB:'Nalatenschap',WILL:'Testament',MILI:'Militaire dienst',_MILT:'Militaire dienst',GRAD:'Diploma',RETI:'Pensioen',DSCR:'Beschrijving',MARR:'Huwelijk',MARB:'Huwelijksafkondiging',MARC:'Huwelijkscontract',MARL:'Huwelijksvergunning',ENGA:'Verloving',DIV:'Echtscheiding',NAME:'Naam',SEX:'Geslacht',PLAC:'Plaats',DATE:'Datum',INDI:'Toegevoegd',FAM:'Gezin',PARENTS:'Ouders',_FSFTID:'FamilySearch'},
+ tl:{withp:' met ',childb:'Geboorte van een kind, ',childc:'Doop van een kind, ',childd:'Overlijden van een kind, ',spoused:'Overlijden van de partner, ',fatherd:'Overlijden van de vader, ',motherd:'Overlijden van de moeder, ',age:'',yrs:' jaar'},
+ q:{ABT:'omstreeks ',EST:'omstreeks ',CAL:'omstreeks ',BEF:'vóór ',AFT:'na ',bet:'tussen ',and:' en ',from:'van ',to:' tot '},
+ m:['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'],
+ bio:{born:(n,w,pl)=>n+' werd geboren'+w+pl,bap:(n,w,pl)=>n+' werd gedoopt'+w+pl,child:(s,f,m)=>', '+(s==='F'?'dochter':s==='M'?'zoon':'kind')+' van '+[f,m].filter(Boolean).join(' en '),
+  mar:(s,sp,w,pl)=>(s==='F'?'Zij':s==='M'?'Hij':'Deze persoon')+' huwde met '+sp+w+pl+'.',kids:n=>n+(n>1?' kinderen zijn bekend.':' kind is bekend.'),
+  died:(s,w,pl,a)=>(s==='F'?'Zij':s==='M'?'Hij':'Deze persoon')+' overleed'+w+pl+(a?', '+a+' jaar oud':'')+'.',on:'op ',inn:'in ',at:' te '}}};
 const MON={JAN:0,FEB:1,MAR:2,APR:3,MAY:4,JUN:5,JUL:6,AUG:7,SEP:8,OCT:9,NOV:10,DEC:11};
 let lang='en',IDX=[],BY={},KIDS={},META=null,CH={},STORIES=null,PLACES=null,NEWS=null;
 const $=s=>document.querySelector(s);
@@ -211,8 +241,9 @@ function names(r,px,fs,min){const sur=r[3]||'',fore=sur?forenames(r):'';
  return[fore?line(fore,given(r),px,fs*.92,min,0):['',fs],line(sur||r[1],sur?null:given(r),px,fs,min,1)]}
 function setTabs(cur){$('#tabs').innerHTML=[['home',L().home],['line',L().line],['surnames',L().surnames],['places',L().places],['stories',L().stories],['share',L().share],['about',L().about]]
  .map(([h,t])=>'<a href="#'+h+'"'+(cur===h?' aria-current="page"':'')+'>'+t+'</a>').join('');
- $('#q').placeholder=L().search;$('#l-en').setAttribute('aria-pressed',lang==='en');$('#l-fr').setAttribute('aria-pressed',lang==='fr');
- document.documentElement.lang=lang;$('#foot').textContent=L().livingnote+' '+L().built+' '+(META?fdate(isoToGed(META.built)):'')+'.'}
+ $('#q').placeholder=L().search;['en','fr','nl'].forEach(l=>$('#l-'+l).setAttribute('aria-pressed',lang===l));
+ document.documentElement.lang=lang;$('#foot').textContent=L().livingnote+' '+L().built+' '+(META?fdate(isoToGed(META.built)):'')+'.';
+ if(META&&META.pub){const a=document.createElement('a');a.href='/people/';a.textContent=L().plain;$('#foot').append(' ',a)}}
 /* ---- the fan of ancestors: map is ahnentafel number -> row, g0 the first ring's generation */
 function climb(start){const map={};const q=start.slice();while(q.length){const [n,id]=q.shift();const r=BY[id];if(!r||n>=128)continue;map[n]=r;if(r[6])q.push([2*n,r[6]]);if(r[7])q.push([2*n+1,r[7]])}return map}
 function fan(map,g0,rings,center){const cx=500,cy=492,R0=84,Tk=(480-R0)/rings,P=(r,a)=>(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1);
@@ -282,7 +313,7 @@ async function person(id){const k=Math.floor(parseInt(id.slice(1),10)/META.chunk
  (p.st.length?'<ul class="plain">'+p.st.map(s=>{const st=STORIES.find(x=>x.slug===s);return st?'<li>'+L().story+': <a href="#story-'+s+'">'+esc(st.title)+'</a></li>':''}).join('')+'</ul>':'')+'</section>';
  const mine=(META.pics||[]).filter(x=>x.ids.includes(p.id));if(mine.length)h+='<section><h2>'+L().photos+'</h2>'+gal(mine,'one')+'</section>';
  h+='<section><h2>'+L().family+'</h2>'+treeHtml(p)+'<p class="small"><a href="#tree-'+p.id+'">'+L().seeanc+'</a></p></section>';
- if(p.tl.length)h+='<section class="narrow"><h2>'+L().timeline+'</h2><ol class="tl">'+p.tl.map(t=>'<li class="'+(t.r?'on':'')+'"><span class="d">'+(fdate(t.d)||L().nodate)+(t.a!==''?' <span class="yrs">'+L().tl.age+esc(t.a)+(lang==='fr'?' ans':'')+'</span>':'')+'</span><span>'+tlText(t)+'</span>'+(t.p?'<span class="muted small">'+esc(t.p)+'</span>':'')+'</li>').join('')+'</ol></section>';
+ if(p.tl.length)h+='<section class="narrow"><h2>'+L().timeline+'</h2><ol class="tl">'+p.tl.map(t=>'<li class="'+(t.r?'on':'')+'"><span class="d">'+(fdate(t.d)||L().nodate)+(t.a!==''?' <span class="yrs">'+L().tl.age+esc(t.a)+(L().tl.yrs||'')+'</span>':'')+'</span><span>'+tlText(t)+'</span>'+(t.p?'<span class="muted small">'+esc(t.p)+'</span>':'')+'</li>').join('')+'</ol></section>';
  if(p.notes&&p.notes.length)h+='<section class="narrow"><h2>'+L().notes+'</h2><div class="read">'+p.notes.map(n=>'<p>'+esc(n)+'</p>').join('')+'</div></section>';
  const all=p.f.concat(...p.fam.map(f=>f.f));
  if(all.length)h+='<section class="narrow"><h2>'+L().facts+'</h2><div class="card">'+all.map(factHtml).join('')+'</div></section>';
@@ -330,10 +361,11 @@ function route(){const h=(location.hash||'#home').slice(1);const q=$('#q').value
  else if(h==='places')places();else if(h.startsWith('pl-'))places(parseInt(h.slice(3),10));else if(h==='stories')stories();else if(h.startsWith('story-'))stories(h.slice(6));
  else if(h==='share')share();else if(h==='about')about();else home();window.scrollTo(0,0)}
 function setLang(l){lang=l;try{localStorage.setItem('vd-lang',l)}catch(e){}route()}
-$('#l-en').addEventListener('click',()=>setLang('en'));$('#l-fr').addEventListener('click',()=>setLang('fr'));
+['en','fr','nl'].forEach(l=>$('#l-'+l).addEventListener('click',()=>setLang(l)));
 $('#q').addEventListener('input',()=>route());
 window.addEventListener('hashchange',()=>{$('#q').value='';route()});
-(async()=>{try{lang=localStorage.getItem('vd-lang')||((navigator.language||'').startsWith('fr')?'fr':'en')}catch(e){}
+(async()=>{try{const asked=new URLSearchParams(location.search).get('lang'),nav=(navigator.language||'').slice(0,2);
+  lang=T[asked]?asked:(localStorage.getItem('vd-lang')||(T[nav]?nav:'en'));if(!T[lang])lang='en';if(T[asked])localStorage.setItem('vd-lang',asked)}catch(e){}
  try{[META,IDX]=await Promise.all([get('meta.json'),get('index.json')]);IDX.forEach(r=>{BY[r[0]]=r});
   IDX.forEach(r=>{[r[6],r[7]].forEach(p=>{if(p)(KIDS[p]=KIDS[p]||[]).push(r[0])})});if(META.preview)$('#preview').hidden=false;route()}
  catch(e){$('#main').innerHTML='<div class="empty">The family tree could not be loaded. Reload the page.</div>'}})();

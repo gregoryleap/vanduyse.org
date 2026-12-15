@@ -1,0 +1,39 @@
+# Van Duyse family history
+
+> The Van Duyse family tree: 5086 ancestors and relatives from Flanders, Hainaut and northern France over 31 generations. A fact checked against a record carries its source and a link to it. With photographs and stories; relatives are invited to add to it. Living people are not shown.
+
+Every person has a plain page at https://vanduyse.org/p/<ID>/ (in Dutch at https://vanduyse.org/nl/p/<ID>/) with a summary in sentences, each fact with its source and a link to the record where it is online, the parents, spouses, children, brothers and sisters, and notes from the records. A fact that was checked against a civil or church register carries its source, the words of the record where they may be shown, and a link; a fact with no source comes from an older family tree and has not been checked yet, so treat it as a lead. To cite a page, give the person's name and the page address; the foot of the page gives the wording.
+
+## Start here
+
+- [People by family name](https://vanduyse.org/people/): all 5086 people in 1660 family names, A to Z
+- [Stories](https://vanduyse.org/stories/): lives told from the records
+- [In het Nederlands](https://vanduyse.org/nl/): the same pages in Dutch
+- [Sitemap](https://vanduyse.org/sitemap.xml): every page
+
+## Largest families
+
+- [Lippens](https://vanduyse.org/names/lippens/): 160 people
+- [Crepon](https://vanduyse.org/names/crepon/): 145 people
+- [de Lovinfosse](https://vanduyse.org/names/de-lovinfosse/): 127 people
+- [van Duyse](https://vanduyse.org/names/van-duyse/): 61 people
+- [Godu](https://vanduyse.org/names/godu/): 51 people
+- [Coppée](https://vanduyse.org/names/coppee/): 48 people
+- [de Frahan](https://vanduyse.org/names/de-frahan/): 47 people
+- [Blanchaert](https://vanduyse.org/names/blanchaert/): 45 people
+- [Wante](https://vanduyse.org/names/wante/): 45 people
+- [De Crepon](https://vanduyse.org/names/de-crepon/): 45 people
+- [van Dievoet](https://vanduyse.org/names/van-dievoet/): 36 people
+- [Roos](https://vanduyse.org/names/roos/): 35 people
+- [Renson](https://vanduyse.org/names/renson/): 35 people
+- [de Ruddere](https://vanduyse.org/names/de-ruddere/): 34 people
+
+## Stories
+
+- [Henri van Duyse of Lokeren (1857-1907): printer, cork manufacturer and alderman](https://vanduyse.org/stories/henri-van-duyse/): Henricus (Henri, in Flemish Hendrik) van Duyse was born at Lokeren, East Flanders, on 13 April 1857, at one in the morning, in his father's house in the Brugstraat. His father, Julius Franciscus (Jules) van Duyse, was a
+- [Words by Henri van Duyse, music by Jaak Opsomer: the Lokeren cantatas of 1899 and 1905](https://vanduyse.org/stories/henri-van-duyse-words-for-music/): Henri van Duyse (1857-1907) did not compose music himself: he wrote the words, and the Lokeren organist and composer Jaak Opsomer (1873-1952) set them to music. Three of his texts for singing are
+- [Father Franciscus Salesius van Duyse (1853-1906): co-founder of De Vrije Stem and Friar Minor](https://vanduyse.org/stories/father-salesius-van-duyse/): Gustavus Adolphus (Gustaaf) van Duyse was born at Lokeren, East Flanders, on 16 June 1853, the first child of the second marriage of Julius Franciscus (Jules) van Duyse, a bookbinder born in Paris, and Catharina Buys of Sinaai.
+
+## Contact
+
+Gregory van Duyse, gregory@vanduyse.org. Photographs, letters, memories and corrections are welcome, in English, French or Dutch.
