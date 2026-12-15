@@ -1,4 +1,11 @@
 [
+["2026-12-14","I6154","Maria Cornelia van de Scholle","PARENTS"],
+["2026-12-14","I6154","Maria Cornelia van de Scholle","INDI"],
+["2026-12-14","I6153","Joanna Maria van de Scholle","PARENTS"],
+["2026-12-14","I6153","Joanna Maria van de Scholle","INDI"],
+["2026-12-14","I6132","Petrus van de Scholle","BURI"],
+["2026-12-14","I6132","Petrus van de Scholle","BURI"],
+["2026-12-14","I6142","Elisabeth Bauwens","_FSFTID"],
 ["2026-12-14","I6152","Bernardus Elewaut","PARENTS"],
 ["2026-12-14","I6152","Bernardus Elewaut","INDI"],
 ["2026-12-14","I6151","Carola Elewaut","PARENTS"],
@@ -71,12 +78,5 @@
 ["2026-12-14","I885","Jacobus van Duyse","CHR"],
 ["2026-12-14","I2780","Jean Baptist Blanchaert","CHR"],
 ["2026-12-14","I6140","Joannes Carolus Blanchaert (De Witte)","PARENTS"],
-["2026-12-14","I6140","Joannes Carolus Blanchaert (De Witte)","INDI"],
-["2026-12-14","I6139","Joannes Blanchaert (De Witte)","PARENTS"],
-["2026-12-14","I6139","Joannes Blanchaert (De Witte)","INDI"],
-["2026-12-14","I6138","Joanna Blanchaert (De Witte)","PARENTS"],
-["2026-12-14","I6138","Joanna Blanchaert (De Witte)","INDI"],
-["2026-12-14","I3801","Judocus ( Joos) Blanchaert","CHR"],
-["2026-12-14","I3801","Judocus ( Joos) Blanchaert","CHR"],
-["2026-12-14","I6133","Elisabeth Scheire","_FSFTID"]
+["2026-12-14","I6140","Joannes Carolus Blanchaert (De Witte)","INDI"]
 ]
