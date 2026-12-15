@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Van Duyse family history</title>
+<meta name="description" content="The Van Duyse family tree: ancestors from Flanders, Hainaut and northern France, each fact with its source, with photographs and stories. Relatives are invited to add to it.">
+<link rel="canonical" href="https://vanduyse.org/">
+<meta name="claude:search" content="A family history site built around a family tree. The home page is a fan chart of ancestors in four colored branches; each person has a page with a small family tree, a short life summary, a timeline, notes from the records, sources with links to the original records, and an invitation to send photographs, stories or corrections. Petrol blue and linen, in English or French. A genealogy website or online family tree.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: the tree is the way in. A fan of ancestors in four branch colors on the home page,
+   a small drawn tree at the top of every person, and one standing invitation to add to it. */
+:root{color-scheme:light;--paper:#f3f1ea;--surface:#ffffff;--ink:#18242b;--text:#36434a;--muted:#687479;--line:#dbd8cd;
+ --deep:#123a42;--on-deep:#eef4f1;--on-deep-muted:#a9c4c1;--accent:#0f6a6e;--accent-soft:#dcebea;
+ --b1:#3f5fa6;--b1s:#dde5f5;--b2:#4d7c47;--b2s:#deecd8;--b3:#8b4b7e;--b3s:#f0deeb;--b4:#a06a12;--b4s:#f6e9cc;
+ --ui:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--read:"Newsreader",Georgia,"Times New Roman",serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--paper:#0f1517;--surface:#171f22;--ink:#eef3f2;--text:#cbd5d6;--muted:#93a2a4;--line:#2b3639;
+ --deep:#0c2a30;--on-deep:#e7f0ee;--on-deep-muted:#8fb0ae;--accent:#6fc7c4;--accent-soft:#17302f;
+ --b1:#9db4ee;--b1s:#1f2b4a;--b2:#9ccf93;--b2s:#1f3320;--b3:#dba3cf;--b3s:#3a2136;--b4:#e6bb6a;--b4s:#3a2c0f}}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#0f1517;--surface:#171f22;--ink:#eef3f2;--text:#cbd5d6;--muted:#93a2a4;--line:#2b3639;
+ --deep:#0c2a30;--on-deep:#e7f0ee;--on-deep-muted:#8fb0ae;--accent:#6fc7c4;--accent-soft:#17302f;
+ --b1:#9db4ee;--b1s:#1f2b4a;--b2:#9ccf93;--b2s:#1f3320;--b3:#dba3cf;--b3s:#3a2136;--b4:#e6bb6a;--b4s:#3a2c0f}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.55 var(--ui)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{color:var(--ink);margin:0;text-wrap:balance}
+h1{font:500 clamp(2rem,5vw,3rem)/1.08 var(--read);letter-spacing:-.01em}
+h2{font:600 1.02rem/1.3 var(--ui)}h3{font:600 .95rem/1.3 var(--ui)}
+p{margin:0;max-width:66ch}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left))}
+.narrow{max-width:760px}
+header.top{background:var(--deep);color:var(--on-deep)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 0 10px}
+.brand{font:500 1.3rem var(--read);color:var(--on-deep);text-decoration:none;margin-right:auto}
+.chip{font:500 .7rem var(--ui);letter-spacing:.07em;text-transform:uppercase;color:var(--deep);background:var(--on-deep-muted);padding:2px 8px;border-radius:99px}
+.search{flex:1 1 220px;min-width:0;max-width:340px;font:400 .95rem var(--ui);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.lang{display:flex;border:1px solid var(--on-deep-muted);border-radius:8px;overflow:hidden}
+.lang button{font:500 .82rem var(--ui);background:none;border:0;color:var(--on-deep-muted);padding:6px 10px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--on-deep);color:var(--deep)}
+nav.tabs{display:flex;flex-wrap:wrap;gap:2px 20px;padding:0 0 12px;font:500 .92rem var(--ui)}
+nav.tabs a{color:var(--on-deep-muted);text-decoration:none;padding:3px 0;border-bottom:2px solid transparent}
+nav.tabs a[aria-current="page"]{color:var(--on-deep);border-color:var(--on-deep)}
+main{display:grid;gap:34px;padding:30px 0 64px}
+section{display:grid;gap:12px;min-width:0}
+.lede{font:400 1.25rem/1.45 var(--read);color:var(--text)}
+.muted{color:var(--muted)}.small{font-size:.86rem}
+.eyebrow{font:600 .72rem var(--ui);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:10px;min-width:0}
+ul.plain{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+ul.cols{columns:3 240px;column-gap:28px;display:block}ul.cols li{break-inside:avoid;margin:0 0 6px}
+.yrs{color:var(--muted);font-size:.84rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.two{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:start}
+/* fan chart */
+.fanbox{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 10px 12px;overflow-x:auto}
+.fanbox svg{display:block;width:100%;min-width:720px;height:auto}
+.fan a{cursor:pointer}.fan a:hover path,.fan a:focus path{stroke:var(--ink);stroke-width:1.6}
+.fan text{font-family:var(--ui);fill:var(--ink);pointer-events:none}
+.fan .un text{fill:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;color:var(--muted);padding:4px 8px 0}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+/* the small tree on a person's page */
+.treewrap{overflow-x:auto;padding:4px 0}
+.tree{display:grid;gap:26px;min-width:560px}
+.trow{display:grid;gap:10px}.trow.gp{grid-template-columns:repeat(4,1fr)}.trow.pa{grid-template-columns:repeat(2,1fr)}
+.slot{position:relative;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.pa .slot.join::before,.me .slot.join::before{content:"";position:absolute;top:-26px;height:13px;left:25%;right:25%;border:1px solid var(--muted);border-top:0}
+.pa .slot.join::after,.me .slot.join::after{content:"";position:absolute;top:-13px;height:13px;left:50%;border-left:1px solid var(--muted)}
+.pc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0;max-width:230px;flex:0 1 230px;display:grid;gap:1px;text-decoration:none;color:var(--ink);font-size:.9rem;line-height:1.25}
+.pc small{color:var(--muted);font-variant-numeric:tabular-nums}
+.pc.none{border-style:dashed;color:var(--muted);background:none}
+.pc.self{background:var(--deep);border-color:var(--deep);color:var(--on-deep)}.pc.self small{color:var(--on-deep-muted)}
+.pc.sp{border-color:var(--muted)}
+.me .slot{display:grid;grid-template-columns:1fr minmax(0,230px) 1fr;align-items:start}
+.me .sps{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.me .sps::before{content:"";width:14px;border-top:1px solid var(--muted)}
+.ch{position:relative;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;border-top:1px solid var(--muted);padding-top:13px}
+.ch::before{content:"";position:absolute;top:-27px;height:26px;left:50%;border-left:1px solid var(--muted)}
+.ch .pc{flex:0 1 200px}
+/* timeline */
+ol.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line);display:grid;gap:14px}
+ol.tl li{position:relative;display:grid;gap:1px}
+ol.tl li::before{content:"";position:absolute;left:-25px;top:.42em;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--muted)}
+ol.tl li.on::before{background:var(--accent);border-color:var(--accent)}
+ol.tl .d{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.read{font:400 1.12rem/1.6 var(--read);color:var(--text)}.read p{margin:0 0 .85em}
+.fact{display:grid;gap:6px;padding:12px 0;border-top:1px solid var(--line)}.fact:first-of-type{border-top:0;padding-top:0}
+.fact h3 span{font-weight:400;color:var(--text)}
+.src{font-size:.9rem;display:grid;gap:3px;padding-left:12px;border-left:2px solid var(--line)}.src .t{color:var(--ink)}
+details summary{cursor:pointer;font-weight:500;font-size:.88rem;color:var(--accent)}
+blockquote{margin:6px 0 0;padding:0;font:italic 400 1.02rem/1.5 var(--read);max-width:66ch}
+.help{background:var(--deep);color:var(--on-deep);border-radius:14px;padding:22px 24px;display:grid;gap:12px}
+.help h2{color:var(--on-deep);font:500 1.5rem/1.2 var(--read)}.help p,.help li{color:var(--on-deep)}.help .muted{color:var(--on-deep-muted)}
+.help a{color:var(--on-deep)}
+.mail{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mail code{font:500 1rem var(--ui);background:rgba(255,255,255,.12);padding:6px 10px;border-radius:8px;user-select:all}
+.btn{font:600 .88rem var(--ui);border-radius:8px;padding:8px 14px;border:1px solid var(--on-deep);background:var(--on-deep);color:var(--deep);cursor:pointer;text-decoration:none}
+.btn.ghost{background:none;color:var(--on-deep)}
+.story-card{display:grid;gap:6px;text-decoration:none;color:inherit;padding:14px 0;border-top:1px solid var(--line)}.story-card:first-child{border-top:0;padding-top:0}
+.story-card b{font:500 1.2rem/1.25 var(--read);color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;align-items:start}
+figure{margin:0;display:grid;gap:7px}figure img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:var(--surface)}
+figcaption{font-size:.86rem;color:var(--muted)}.gal.one{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),300px))}
+.gen{display:grid;gap:8px}.gen h3{display:flex;gap:10px;align-items:baseline}
+.empty{padding:18px;border:1px dashed var(--line);border-radius:10px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:.84rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="bar">
+    <a class="brand" href="#home">Van Duyse family history</a>
+    <span class="chip" id="preview" hidden>Preview</span>
+    <input class="search" id="q" type="search" autocomplete="off" aria-label="Search a name">
+    <div class="lang" role="group" aria-label="Language"><button id="l-en" type="button">EN</button><button id="l-fr" type="button">FR</button></div>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Sections"></nav>
+</div></header>
+<div class="wrap"><main id="main"><p class="muted" id="loading">Loading the family tree.</p></main></div>
+<footer><div class="wrap" id="foot"></div></footer>
+<script>
+const T={en:{home:'Tree',line:'All generations',surnames:'Names',places:'Places',stories:'Stories',share:'Share',about:'About',
+ search:'Search a name, a year',h1:'Four families, one tree',
+ intro:'The Van Duyse family and the lines behind it, from Flanders, Hainaut and northern France. Choose anyone in the fan to open their page. A colored cell means at least one fact about that person has been checked against a record.',
+ center:['Our family','today'],branch:'branch',proved:'checked against a record',unproved:'from an older tree, not checked yet',
+ allstories:'Stories',albums:'From the family albums',photos:'Photographs',recent:'Recently added or corrected',timeline:'Timeline',family:'Family tree',father:'Father',mother:'Mother',unknownp:'not known yet',
+ facts:'Facts and their sources',nosrc:'No source yet. This comes from an older family tree and still has to be checked against a record.',
+ online:'See the record online',text:'What the record says',recs:'Records to see online',fs:'On FamilySearch',anc:'Direct ancestor',gen:'Generation',
+ also:'Also written',nodate:'no date',found:'found',none:'Nobody matches. Try a surname alone, or a year.',more:'more: narrow the search',
+ pplace:'People with an event here',psur:'People named',show:'show',story:'Life story',notes:'From the records',brief:'In brief',
+ treefrom:'Ancestors of',seeanc:'See all ancestors',desc:'Descendants',page:'Open the page',
+ livingnote:'Living people are not shown.',built:'Updated',
+ helpT:'Do you know more?',helpP:'A photograph, a letter, a prayer card, a memory, a correction: one message can fill a gap that no archive can. Everything received is credited to the person who sent it.',
+ helpFor:n=>'Do you know more about '+n+'?',write:'Write to',copy:'Copy the address',copied:'Copied',mailto:'Open in your mail program',
+ wanted:'What we are looking for',lang3:'You can write in English, French or Dutch.',
+ s1:'This tree is a family effort. Much of what is here came from relatives and local historians who shared what they had.',
+ s2:'What helps most: photographs with the names written on them, prayer cards and death announcements, letters, family papers, stories you were told, and corrections when something here is wrong.',
+ s3:'Send a scan or a phone photograph, and say who is in it and where it comes from. It is checked against the records, added to the person it belongs to, and credited to you. Nothing about living people is published.',
+ a1:'This site is generated from one research file kept by the family. Nothing is typed twice: when a record is read and the tree is corrected, the page changes with it.',
+ a2:'A filled dot or a colored cell means the fact rests on a record that was read: a civil act, a parish register entry, a notarial deed. An empty one means the value comes from an older family tree and has not been checked yet.',
+ a3:'Record images are not copied here. Each one is linked to the archive or to FamilySearch, where it can be seen in its register.',
+ a4:'Living people are left out: anyone with no death recorded who was born in 1926 or later, and anyone whose dates are unknown and cannot be placed before then.',
+ k:{BIRT:'Birth',CHR:'Baptism',BAPM:'Baptism',DEAT:'Death',BURI:'Burial',CREM:'Cremation',OCCU:'Occupation',RESI:'Residence',CENS:'Census',EVEN:'Event',EMIG:'Emigration',IMMI:'Immigration',NATU:'Naturalisation',EDUC:'Education',RELI:'Religion',NATI:'Nationality',TITL:'Title',CONF:'Confirmation',PROB:'Probate',WILL:'Will',MILI:'Military service',_MILT:'Military service',GRAD:'Graduation',RETI:'Retirement',DSCR:'Description',MARR:'Marriage',MARB:'Banns',MARC:'Marriage contract',MARL:'Marriage licence',ENGA:'Engagement',DIV:'Divorce',NAME:'Name',SEX:'Sex',PLAC:'Place',DATE:'Date',INDI:'Added',FAM:'Family',PARENTS:'Parents',_FSFTID:'FamilySearch'},
+ tl:{withp:' with ',childb:'Birth of a child, ',childc:'Baptism of a child, ',childd:'Death of a child, ',spoused:'Death of the spouse, ',fatherd:'Death of the father, ',motherd:'Death of the mother, ',age:'age '},
+ q:{ABT:'about ',EST:'about ',CAL:'about ',BEF:'before ',AFT:'after ',bet:'between ',and:' and ',from:'from ',to:' to '},
+ m:['January','February','March','April','May','June','July','August','September','October','November','December'],
+ bio:{born:(n,w,pl)=>n+' was born'+w+pl,bap:(n,w,pl)=>n+' was baptised'+w+pl,child:(s,f,m)=>', '+(s==='F'?'daughter':s==='M'?'son':'child')+' of '+[f,m].filter(Boolean).join(' and '),
+  mar:(s,sp,w,pl)=>(s==='F'?'She':s==='M'?'He':'They')+' married '+sp+w+pl+'.',kids:n=>n+(n>1?' children are recorded.':' child is recorded.'),
+  died:(s,w,pl,a)=>(s==='F'?'She':s==='M'?'He':'They')+' died'+w+pl+(a?', aged '+a:'')+'.',on:'on ',inn:'in ',at:' in '}},
+fr:{home:'Arbre',line:'Toutes les générations',surnames:'Noms',places:'Lieux',stories:'Récits',share:'Partager',about:'À propos',
+ search:'Chercher un nom, une année',h1:'Quatre familles, un arbre',
+ intro:'La famille Van Duyse et les lignées qui la précèdent, en Flandre, en Hainaut et dans le nord de la France. Choisissez une personne dans l’éventail pour ouvrir sa page. Une case colorée signifie qu’au moins un fait a été vérifié dans un acte.',
+ center:['Notre famille','aujourd’hui'],branch:'branche',proved:'vérifié dans un acte',unproved:'issu d’un ancien arbre, pas encore vérifié',
+ allstories:'Récits',albums:'Dans les albums de famille',photos:'Photographies',recent:'Ajouts et corrections récents',timeline:'Chronologie',family:'Arbre familial',father:'Père',mother:'Mère',unknownp:'pas encore connu',
+ facts:'Faits et sources',nosrc:'Pas encore de source. Ce fait vient d’un ancien arbre familial et doit encore être vérifié dans un acte.',
+ online:'Voir l’acte en ligne',text:'Ce que dit l’acte',recs:'Actes à voir en ligne',fs:'Sur FamilySearch',anc:'Ancêtre direct',gen:'Génération',
+ also:'Écrit aussi',nodate:'sans date',found:'trouvés',none:'Aucun résultat. Essayez un nom de famille seul, ou une année.',more:'de plus : précisez la recherche',
+ pplace:'Personnes ayant un événement ici',psur:'Personnes nommées',show:'afficher',story:'Récit de vie',notes:'Dans les actes',brief:'En bref',
+ treefrom:'Ancêtres de',seeanc:'Voir tous les ancêtres',desc:'Descendants',page:'Ouvrir la page',
+ livingnote:'Les personnes vivantes ne sont pas affichées.',built:'Mis à jour le',
+ helpT:'Vous en savez plus ?',helpP:'Une photographie, une lettre, un souvenir pieux, un souvenir de famille, une correction : un seul message peut combler un vide qu’aucun dépôt d’archives ne comblera. Tout ce qui est reçu est crédité à la personne qui l’envoie.',
+ helpFor:n=>'Vous en savez plus sur '+n+' ?',write:'Écrire à',copy:'Copier l’adresse',copied:'Copié',mailto:'Ouvrir dans votre messagerie',
+ wanted:'Ce que nous cherchons',lang3:'Vous pouvez écrire en français, en anglais ou en néerlandais.',
+ s1:'Cet arbre est une œuvre de famille. Une grande partie de ce qui s’y trouve vient de parents et d’historiens locaux qui ont partagé ce qu’ils avaient.',
+ s2:'Ce qui aide le plus : des photographies avec les noms inscrits, des souvenirs pieux et des faire-part, des lettres, des papiers de famille, des récits qu’on vous a racontés, et des corrections quand quelque chose ici est faux.',
+ s3:'Envoyez un scan ou une photo prise au téléphone, en précisant qui y figure et d’où elle vient. Elle est vérifiée dans les actes, ajoutée à la personne concernée, et créditée à votre nom. Rien n’est publié sur les personnes vivantes.',
+ a1:'Ce site est généré à partir d’un seul dossier de recherche tenu par la famille. Rien n’est saisi deux fois : quand un acte est lu et l’arbre corrigé, la page change avec lui.',
+ a2:'Un point plein ou une case colorée signifie que le fait repose sur un acte qui a été lu : acte d’état civil, registre paroissial, acte notarié. Un point vide signifie que la valeur vient d’un ancien arbre familial et n’a pas encore été vérifiée.',
+ a3:'Les images des actes ne sont pas copiées ici. Chacune renvoie au dépôt d’archives ou à FamilySearch, où elle se consulte dans son registre.',
+ a4:'Les personnes vivantes sont exclues : toute personne sans décès connu née en 1926 ou après, et toute personne sans dates qu’on ne peut situer avant.',
+ k:{BIRT:'Naissance',CHR:'Baptême',BAPM:'Baptême',DEAT:'Décès',BURI:'Inhumation',CREM:'Crémation',OCCU:'Profession',RESI:'Domicile',CENS:'Recensement',EVEN:'Événement',EMIG:'Émigration',IMMI:'Immigration',NATU:'Naturalisation',EDUC:'Études',RELI:'Religion',NATI:'Nationalité',TITL:'Titre',CONF:'Confirmation',PROB:'Succession',WILL:'Testament',MILI:'Service militaire',_MILT:'Service militaire',GRAD:'Diplôme',RETI:'Retraite',DSCR:'Description',MARR:'Mariage',MARB:'Bans',MARC:'Contrat de mariage',MARL:'Licence de mariage',ENGA:'Fiançailles',DIV:'Divorce',NAME:'Nom',SEX:'Sexe',PLAC:'Lieu',DATE:'Date',INDI:'Ajout',FAM:'Famille',PARENTS:'Parents',_FSFTID:'FamilySearch'},
+ tl:{withp:' avec ',childb:'Naissance d’un enfant, ',childc:'Baptême d’un enfant, ',childd:'Décès d’un enfant, ',spoused:'Décès du conjoint, ',fatherd:'Décès du père, ',motherd:'Décès de la mère, ',age:'à '},
+ q:{ABT:'vers ',EST:'vers ',CAL:'vers ',BEF:'avant ',AFT:'après ',bet:'entre ',and:' et ',from:'de ',to:' à '},
+ m:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],
+ bio:{born:(n,w,pl,s)=>n+' est né'+(s==='F'?'e':'')+w+pl,bap:(n,w,pl,s)=>n+' a été baptisé'+(s==='F'?'e':'')+w+pl,child:(s,f,m)=>', '+(s==='F'?'fille':s==='M'?'fils':'enfant')+' de '+[f,m].filter(Boolean).join(' et de '),
+  mar:(s,sp,w,pl)=>(s==='F'?'Elle':'Il')+' a épousé '+sp+w+pl+'.',kids:n=>'On lui connaît '+n+(n>1?' enfants.':' enfant.'),
+  died:(s,w,pl,a)=>(s==='F'?'Elle est morte':'Il est mort')+w+pl+(a?', à '+a+' ans':'')+'.',on:'le ',inn:'en ',at:' à '}}};
+const MON={JAN:0,FEB:1,MAR:2,APR:3,MAY:4,JUN:5,JUL:6,AUG:7,SEP:8,OCT:9,NOV:10,DEC:11};
+let lang='en',IDX=[],BY={},KIDS={},META=null,CH={},STORIES=null,PLACES=null,NEWS=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const L=()=>T[lang];
+const norm=s=>String(s).normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'x';
+async function get(name){const r=await fetch('data/'+name);if(!r.ok)throw new Error(name);return r.json()}
+function one(d){const m=/^(?:(\d{1,2}) )?(?:([A-Z]{3}) )?(\d{3,4})$/.exec(d.trim());if(!m)return esc(d.toLowerCase());
+ const mo=m[2]!==undefined?L().m[MON[m[2]]]:'';if(m[2]!==undefined&&mo===undefined)return esc(d.toLowerCase());
+ if(lang==='fr')return [m[1]?(m[1]==='1'?'1er':m[1]):'',mo,m[3]].filter(Boolean).join(' ');return [m[1],mo,m[3]].filter(Boolean).join(' ')}
+function fdate(d){if(!d)return '';d=d.toUpperCase().trim();let m;
+ if(m=/^BET (.+) AND (.+)$/.exec(d))return L().q.bet+one(m[1])+L().q.and+one(m[2]);
+ if(m=/^FROM (.+) TO (.+)$/.exec(d))return L().q.from+one(m[1])+L().q.to+one(m[2]);
+ if(m=/^(ABT|EST|CAL|BEF|AFT) (.+)$/.exec(d))return L().q[m[1]]+one(m[2]);return one(d)}
+function when(d){if(!d)return '';const u=d.toUpperCase().trim();if(/^(ABT|EST|CAL|BEF|AFT|BET|FROM)/.test(u))return ' '+fdate(d);return ' '+(/^\d{1,2} [A-Z]{3} \d{3,4}$/.test(u)?L().bio.on:L().bio.inn)+fdate(d)}
+const town=p=>p?L().bio.at+esc(p.split(',')[0]):'';
+function isoToGed(i){const [y,m,d]=i.split('-');return parseInt(d,10)+' '+Object.keys(MON)[parseInt(m,10)-1]+' '+y}
+const plink=(id,n,y)=>'<a href="#p-'+id+'">'+esc(n)+'</a>'+(y?' <span class="yrs">'+esc(y)+'</span>':'');
+const row=r=>plink(r[0],r[1],r[2]);
+const given=r=>{const s=r[3]&&r[1].endsWith(r[3])?r[1].slice(0,r[1].length-r[3].length).trim():r[1];return s.split(' ')[0]||r[1]};
+function fit(r,max){const full=r[1],g=given(r),s=r[3]||'';const opts=[full,(g+' '+s).trim(),(g?g[0]+'. ':'')+s,s||g];
+ for(const o of opts)if(o.length<=max)return o;const o=opts[3];return max>3?o.slice(0,max-1)+'…':o.slice(0,max)}
+function setTabs(cur){$('#tabs').innerHTML=[['home',L().home],['line',L().line],['surnames',L().surnames],['places',L().places],['stories',L().stories],['share',L().share],['about',L().about]]
+ .map(([h,t])=>'<a href="#'+h+'"'+(cur===h?' aria-current="page"':'')+'>'+t+'</a>').join('');
+ $('#q').placeholder=L().search;$('#l-en').setAttribute('aria-pressed',lang==='en');$('#l-fr').setAttribute('aria-pressed',lang==='fr');
+ document.documentElement.lang=lang;$('#foot').textContent=L().livingnote+' '+L().built+' '+(META?fdate(isoToGed(META.built)):'')+'.'}
+/* ---- the fan of ancestors: map is ahnentafel number -> row, g0 the first ring's generation */
+function climb(start){const map={};const q=start.slice();while(q.length){const [n,id]=q.shift();const r=BY[id];if(!r||n>=128)continue;map[n]=r;if(r[6])q.push([2*n,r[6]]);if(r[7])q.push([2*n+1,r[7]])}return map}
+function fan(map,g0,rings,center){const cx=500,cy=492,R0=84,Tk=(480-R0)/rings,P=(r,a)=>(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1);
+ let s='<svg class="fan" viewBox="0 0 1000 500" role="img" aria-label="'+esc(L().home)+'"><defs>',cells='';
+ for(let i=0;i<rings;i++){const g=g0+i,n=2**g,ri=R0+i*Tk,ro=ri+Tk,rm=(ri+ro)/2,da=Math.PI/n;
+  for(let k=0;k<n;k++){const num=n+k,r=map[num],a0=Math.PI+k*da,a1=a0+da,am=(a0+a1)/2,b=1+Math.min(3,Math.floor(k*4/n));
+   const path='M'+P(ri,a0)+'L'+P(ro,a0)+'A'+ro+' '+ro+' 0 0 1 '+P(ro,a1)+'L'+P(ri,a1)+'A'+ri+' '+ri+' 0 0 0 '+P(ri,a0)+'Z';
+   if(!r){cells+='<path d="'+path+'" fill="none" stroke="var(--line)" stroke-dasharray="2 3"/>';continue}
+   const ok=r[9],fill=ok?'var(--b'+b+'s)':'var(--surface)',stroke=ok?'var(--b'+b+')':'var(--line)';let label='';
+   if(n<=8){const arc=rm*da,max=Math.floor((arc-10)/6.4),id='a'+num;
+    s+='<path id="'+id+'" d="M'+P(rm-4,a0)+'A'+(rm-4)+' '+(rm-4)+' 0 0 1 '+P(rm-4,a1)+'"/><path id="'+id+'y" d="M'+P(rm-19,a0)+'A'+(rm-19)+' '+(rm-19)+' 0 0 1 '+P(rm-19,a1)+'"/>';
+    label='<text font-size="12.5" font-weight="600" text-anchor="middle"><textPath href="#'+id+'" startOffset="50%">'+esc(fit(r,max))+'</textPath></text><text font-size="10.5" text-anchor="middle" opacity=".75"><textPath href="#'+id+'y" startOffset="50%">'+esc(r[2])+'</textPath></text>'}
+   else{const deg=am*180/Math.PI,left=Math.cos(am)<0,fs=n>=64?8.2:n>=32?9.4:10.5,max=Math.floor((Tk-10)/(fs*.56));
+    const two=n===16,rr=left?ro-5:ri+5,[x,y]=P(rr,am).split(' ');
+    label='<text font-size="'+fs+'" transform="translate('+x+' '+y+') rotate('+(left?deg+180:deg).toFixed(1)+')" dominant-baseline="middle">'+(two?'<tspan x="0" dy="-.45em" font-weight="600">'+esc(fit(r,max))+'</tspan><tspan x="0" dy="1.15em" opacity=".75">'+esc(r[2])+'</tspan>':esc(fit(r,max)))+'</text>'}
+   cells+='<a href="#p-'+r[0]+'" class="'+(ok?'':'un')+'"><title>'+esc(r[1]+(r[2]?' ('+r[2]+')':''))+'</title><path d="'+path+'" fill="'+fill+'" stroke="'+stroke+'"/>'+label+'</a>'}}
+ s+='</defs>'+cells+'<circle cx="'+cx+'" cy="'+cy+'" r="'+(R0-8)+'" fill="var(--deep)"/>'+center.map((t,i)=>'<text x="'+cx+'" y="'+(cy-34+i*17-(center.length-2)*8)+'" text-anchor="middle" font-size="'+(i?11.5:13.5)+'" font-weight="'+(i?400:600)+'" style="fill:var(--on-deep)">'+esc(t)+'</text>').join('')+'</svg>';
+ return s}
+function legend(map,g){let h='';if(g<=2)[4,5,6,7].forEach((n,i)=>{const r=g===2?map[n]:map[n];if(r)h+='<span><i style="background:var(--b'+(i+1)+')"></i>'+esc(r[3]||r[1])+'</span>'});
+ return '<div class="legend">'+h+'<span><i style="background:var(--b1s);border:1px solid var(--b1)"></i>'+L().proved+'</span><span><i style="background:var(--surface);border:1px solid var(--line)"></i>'+L().unproved+'</span></div>'}
+function homeFan(){const start=IDX.filter(r=>r[4]>=2&&r[4]<=7).map(r=>[r[4],r[0]]);const map=climb(start);const g0=(map[2]||map[3])?1:2;
+ return '<div class="fanbox">'+fan(map,g0,5,L().center)+legend(map,2)+'</div>'}
+/* ---- help */
+function helpBox(p){const c=META.contact||{};if(!c.email)return '';const subj=p?p.n+(p.y?' ('+p.y+')':'')+', '+p.id:META.title;
+ return '<section class="help"><h2>'+(p?L().helpFor(esc(given(BY[p.id]||[0,p.n,'',''])+' '+((BY[p.id]||[])[3]||''))):L().helpT)+'</h2><p>'+L().helpP+'</p>'+
+ '<div class="mail"><span>'+L().write+' '+esc(c.name)+':</span><code id="addr">'+esc(c.email)+'</code><button class="btn" type="button" id="copy">'+L().copy+'</button><a class="btn ghost" href="mailto:'+esc(c.email)+'?subject='+encodeURIComponent(subj)+'">'+L().mailto+'</a></div><p class="muted small">'+L().lang3+'</p></section>'}
+function wireCopy(){const b=$('#copy');if(!b)return;b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#addr').textContent);b.textContent=L().copied}catch(e){const r=document.createRange();r.selectNodeContents($('#addr'));const s=getSelection();s.removeAllRanges();s.addRange(r)}})}
+function wantedList(){return '<ul class="plain">'+META.wanted.map(w=>'<li>'+esc(w[lang]||w.en)+(w.id&&BY[w.id]?' <a href="#p-'+w.id+'">'+esc(BY[w.id][1])+'</a>':'')+'</li>').join('')+'</ul>'}
+const gal=(list,cls)=>'<div class="gal '+(cls||'')+'">'+list.map(p=>'<figure><img loading="lazy" src="img/'+esc(p.f)+'" alt="'+esc(p[lang]||p.en)+'"><figcaption>'+esc(p[lang]||p.en)+(cls?'':p.ids.filter(i=>BY[i]).map(i=>' <a href="#p-'+i+'">'+esc(given(BY[i]))+'</a>').join(''))+'</figcaption></figure>').join('')+'</div>';
+/* ---- a person */
+function kind(f){return f.k==='EVEN'&&f.v?esc(f.v):(L().k[f.k]||esc(f.k))}
+function tlText(t){const c=t.c,w=t.w?'<a href="#p-'+t.w.id+'">'+esc(t.w.n)+'</a>':'';
+ if(c.startsWith('with:'))return (L().k[c.slice(5)]||c.slice(5))+L().tl.withp+w;
+ if(c==='child:BIRT')return L().tl.childb+w;if(c==='child:CHR')return L().tl.childc+w;if(c==='child:DEAT')return L().tl.childd+w;
+ if(c==='spouse:DEAT')return L().tl.spoused+w;if(c==='father:DEAT')return L().tl.fatherd+w;if(c==='mother:DEAT')return L().tl.motherd+w;
+ return (L().k[c]||esc(c))+(t.v?': '+esc(t.v):'')}
+function srcHtml(s){let h='<div class="src"><div class="t">'+esc(s.t)+'</div>';if(s.g)h+='<div class="muted">'+esc(s.g)+'</div>';
+ if(s.u)h+='<div><a href="'+esc(s.u)+'" rel="noopener">'+L().online+'</a></div>';
+ if(s.x)h+='<details><summary>'+L().text+'</summary><blockquote>'+esc(s.x)+'</blockquote></details>';return h+'</div>'}
+function factHtml(f){return '<div class="fact"><h3>'+kind(f)+(f.k!=='EVEN'&&f.v?': <span>'+esc(f.v)+'</span>':'')+' <span>'+[fdate(f.d)||L().nodate,esc(f.p)].filter(Boolean).join(', ')+'</span></h3>'+
+ (f.s.length?f.s.map(srcHtml).join(''):'<div class="src muted">'+L().nosrc+'</div>')+'</div>'}
+const pc=(r,cls)=>r?'<a class="pc '+(cls||'')+'" href="#p-'+r[0]+'"><span>'+esc(r[1])+'</span><small>'+esc(r[2])+'</small></a>':'<span class="pc none">'+L().unknownp+'</span>';
+function treeHtml(p){const me=BY[p.id],fa=BY[me[6]],mo=BY[me[7]];let h='<div class="treewrap"><div class="tree">';
+ if(fa||mo){const gp=[fa&&BY[fa[6]],fa&&BY[fa[7]],mo&&BY[mo[6]],mo&&BY[mo[7]]];
+  if(gp.some(Boolean))h+='<div class="trow gp">'+gp.map(g=>'<div class="slot">'+pc(g)+'</div>').join('')+'</div>';
+  h+='<div class="trow pa"><div class="slot'+(gp[0]||gp[1]?' join':'')+'">'+pc(fa)+'</div><div class="slot'+(gp[2]||gp[3]?' join':'')+'">'+pc(mo)+'</div></div>'}
+ h+='<div class="trow me"><div class="slot'+(fa||mo?' join':'')+'"><span></span><span class="pc self"><span>'+esc(p.n)+'</span><small>'+esc(p.y)+'</small></span><div class="sps">'+p.fam.map(f=>f.sp?pc(BY[f.sp.id],'sp'):'').join('')+'</div></div></div>';
+ const kids=[].concat(...p.fam.map(f=>f.ch));if(kids.length)h+='<div class="ch">'+kids.map(c=>pc(BY[c.id])).join('')+'</div>';
+ return h+'</div></div>'}
+function brief(p){const B=L().bio,s=p.sex,me=BY[p.id],first=given(me),f=x=>p.f.find(y=>y.k===x&&(y.d||y.p));
+ const b=f('BIRT'),c=f('CHR')||f('BAPM'),d=f('DEAT')||f('BURI');let t='';
+ const par=B.child(s,(p.par.find(x=>x.role==='father')||{}).n,(p.par.find(x=>x.role==='mother')||{}).n);
+ if(b)t+=B.born(esc(first),when(b.d),town(b.p),s);else if(c)t+=B.bap(esc(first),when(c.d),town(c.p),s);
+ if(t){if(p.par.length)t+=esc(par);t+='. '}
+ p.fam.forEach(fm=>{if(!fm.sp)return;const m=fm.f.find(y=>y.k==='MARR')||{};t+=B.mar(s,esc(fm.sp.n),when(m.d),town(m.p))+' '});
+ const kids=p.fam.reduce((n,fm)=>n+fm.ch.length,0),by=parseInt((p.y||'').split('-')[0],10);if(kids&&by&&by<1870)t+=B.kids(kids)+' ';
+ if(d&&d.k==='DEAT'){const a=(p.tl.find(x=>x.c==='DEAT')||{}).a;t+=B.died(s,when(d.d),town(d.p),a)}
+ return t.trim()}
+async function person(id){const k=Math.floor(parseInt(id.slice(1),10)/META.chunk);
+ if(!CH[k])CH[k]=await get('p-'+String(k).padStart(2,'0')+'.json');const p=CH[k].find(x=>x.id===id);if(!p)return home();
+ if(!STORIES&&p.st.length)STORIES=await get('stories.json');const bf=brief(p);
+ let h='<section class="narrow"><p class="eyebrow">'+(p.sosa?L().anc+' · '+L().gen+' '+Math.floor(Math.log2(p.sosa)):'&nbsp;')+'</p><h1>'+esc(p.n)+'</h1><p class="muted">'+esc(p.y)+
+ (p.alt.length?' · '+L().also+': '+p.alt.map(esc).join('; '):'')+(p.fs?' · <a href="https://www.familysearch.org/tree/person/details/'+esc(p.fs)+'" rel="noopener">'+L().fs+'</a>':'')+'</p>'+
+ (bf?'<p class="lede">'+bf+'</p>':'')+
+ (p.st.length?'<ul class="plain">'+p.st.map(s=>{const st=STORIES.find(x=>x.slug===s);return st?'<li>'+L().story+': <a href="#story-'+s+'">'+esc(st.title)+'</a></li>':''}).join('')+'</ul>':'')+'</section>';
+ const mine=(META.pics||[]).filter(x=>x.ids.includes(p.id));if(mine.length)h+='<section><h2>'+L().photos+'</h2>'+gal(mine,'one')+'</section>';
+ h+='<section><h2>'+L().family+'</h2>'+treeHtml(p)+'<p class="small"><a href="#tree-'+p.id+'">'+L().seeanc+'</a></p></section>';
+ if(p.tl.length)h+='<section class="narrow"><h2>'+L().timeline+'</h2><ol class="tl">'+p.tl.map(t=>'<li class="'+(t.r?'on':'')+'"><span class="d">'+(fdate(t.d)||L().nodate)+(t.a!==''?' <span class="yrs">'+L().tl.age+esc(t.a)+(lang==='fr'?' ans':'')+'</span>':'')+'</span><span>'+tlText(t)+'</span>'+(t.p?'<span class="muted small">'+esc(t.p)+'</span>':'')+'</li>').join('')+'</ol></section>';
+ if(p.notes&&p.notes.length)h+='<section class="narrow"><h2>'+L().notes+'</h2><div class="read">'+p.notes.map(n=>'<p>'+esc(n)+'</p>').join('')+'</div></section>';
+ const all=p.f.concat(...p.fam.map(f=>f.f));
+ if(all.length)h+='<section class="narrow"><h2>'+L().facts+'</h2><div class="card">'+all.map(factHtml).join('')+'</div></section>';
+ if(p.rec.length)h+='<section class="narrow"><h2>'+L().recs+'</h2><div class="card"><ul class="plain">'+p.rec.map(r=>'<li>'+(r.d?'<span class="yrs">'+esc(r.d)+'</span> ':'')+esc(r.s)+' <a href="'+esc(r.u)+'" rel="noopener">'+L().online+'</a></li>').join('')+'</ul></div></section>';
+ h+=helpBox(p);$('#main').innerHTML=h;wireCopy();document.title=p.n+' · '+META.title}
+function descList(id,depth){const ks=(KIDS[id]||[]).map(x=>BY[x]).filter(Boolean).sort((a,b)=>(a[2]||'9').localeCompare(b[2]||'9'));if(!ks.length||depth>3)return '';
+ return '<ul class="plain" style="margin:6px 0 0 18px">'+ks.map(r=>'<li>'+row(r)+descList(r[0],depth+1)+'</li>').join('')+'</ul>'}
+function treeView(id){const r=BY[id];if(!r)return home();const map=climb([[1,id]]);delete map[1];const d=descList(id,1);
+ $('#main').innerHTML='<section><p class="eyebrow">'+L().treefrom+'</p><h1>'+esc(r[1])+'</h1><p class="small"><a href="#p-'+id+'">'+L().page+'</a></p><div class="fanbox">'+fan(map,1,5,[given(r),r[3]||'',r[2]])+legend(map,1)+'</div></section>'+
+ (d?'<section class="narrow"><h2>'+L().desc+'</h2><div class="card">'+d+'</div></section>':'');document.title=r[1]+' · '+META.title}
+function list(rows){return '<ul class="plain cols">'+rows.map(r=>'<li>'+row(r)+(r[5]?' <span class="yrs">'+esc(r[5])+'</span>':'')+'</li>').join('')+'</ul>'}
+/* ---- home and the other views */
+async function loadStories(){if(!STORIES)STORIES=await get('stories.json')}
+async function loadNews(){if(!NEWS)NEWS=await get('new.json')}
+const storyCards=()=>STORIES.map(s=>'<a class="story-card" href="#story-'+s.slug+'"><b>'+esc(s.title)+'</b><span>'+esc(s.ex)+'…</span></a>').join('');
+function newsList(n){const seen=new Set(),out=[];for(const r of NEWS){if(seen.has(r[1]))continue;seen.add(r[1]);out.push(r);if(out.length>=n)break}
+ return '<ul class="plain">'+out.map(r=>'<li>'+plink(r[1],r[2],(BY[r[1]]||[])[2])+' <span class="muted small">'+(L().k[r[3]]||'')+', '+fdate(isoToGed(r[0]))+'</span></li>').join('')+'</ul>'}
+function home(){let h='<section><h1>'+L().h1+'</h1><p class="lede">'+L().intro+'</p>'+homeFan()+'</section>';
+ if((META.pics||[]).length)h+='<section><h2>'+L().albums+'</h2>'+gal(META.pics)+'</section>';
+ h+='<div class="two"><section><h2>'+L().allstories+'</h2><div class="card" id="home-stories"></div></section><section><h2>'+L().wanted+'</h2><div class="card">'+wantedList()+'<p class="small"><a href="#share">'+L().share+'</a></p></div></section></div>';
+ h+=helpBox(null)+'<section><h2>'+L().recent+'</h2><div class="card" id="home-news"></div></section>';
+ $('#main').innerHTML=h;wireCopy();document.title=META.title;
+ loadStories().then(()=>{const e=$('#home-stories');if(e)e.innerHTML=storyCards()});loadNews().then(()=>{const e=$('#home-news');if(e)e.innerHTML=newsList(10)})}
+function lineView(){const g={};IDX.filter(r=>r[4]>0).forEach(r=>{const n=Math.floor(Math.log2(r[4]));(g[n]=g[n]||[]).push(r)});
+ let h='<section><h1>'+L().line+'</h1><p class="muted">'+L().livingnote+'</p></section>';
+ Object.keys(g).map(Number).sort((a,b)=>a-b).forEach(n=>{const rows=g[n].sort((a,b)=>a[4]-b[4]);const body=list(rows);
+  h+='<section class="gen"><h3>'+L().gen+' '+n+' <span class="yrs">'+rows.length+'</span></h3>'+(n<=7?'<div class="card">'+body+'</div>':'<details class="card"><summary>'+L().show+' ('+rows.length+')</summary>'+body+'</details>')+'</section>'});
+ $('#main').innerHTML=h;document.title=L().line+' · '+META.title}
+function surnames(){$('#main').innerHTML='<section><h1>'+L().surnames+'</h1><ul class="plain cols">'+META.surnames.map(s=>'<li><a href="#s-'+slug(s[0])+'">'+esc(s[0])+'</a> <span class="yrs">'+s[1]+'</span></li>').join('')+'</ul></section>'}
+function surname(sl){const rows=IDX.filter(r=>slug(r[3]||'(no surname)')===sl);$('#main').innerHTML='<section><h1>'+esc(rows.length?rows[0][3]||'(no surname)':sl)+'</h1><p class="muted">'+L().psur+': '+rows.length+'</p>'+list(rows.sort((a,b)=>(a[2]||'9').localeCompare(b[2]||'9')))+'</section>'}
+async function places(i){if(!PLACES)PLACES=await get('places.json');
+ if(i===undefined){$('#main').innerHTML='<section><h1>'+L().places+'</h1><ul class="plain cols">'+PLACES.map((p,n)=>'<li><a href="#pl-'+n+'">'+esc(p[0])+'</a> <span class="yrs">'+p[1].length+'</span></li>').join('')+'</ul></section>';return}
+ const p=PLACES[i];if(!p)return places();$('#main').innerHTML='<section><h1>'+esc(p[0])+'</h1><p class="muted">'+L().pplace+': '+p[1].length+'</p>'+list(p[1].map(id=>BY[id]).filter(Boolean))+'</section>'}
+async function stories(sl){await loadStories();if(!sl){$('#main').innerHTML='<section class="narrow"><h1>'+L().allstories+'</h1><div class="card">'+storyCards()+'</div></section>'+helpBox(null);wireCopy();return}
+ const s=STORIES.find(x=>x.slug===sl);if(!s)return stories();const r=BY[s.person];
+ $('#main').innerHTML='<section class="narrow"><p class="eyebrow">'+L().story+'</p><h1>'+esc(s.title)+'</h1>'+(r?'<p class="small">'+row(r)+'</p>':'')+'</section><section class="narrow read">'+s.html+'</section>'+helpBox(r?{id:r[0],n:r[1],y:r[2]}:null);wireCopy();document.title=s.title}
+function share(){$('#main').innerHTML='<section class="narrow"><h1>'+L().helpT+'</h1><p class="lede">'+L().s1+'</p><p>'+L().s2+'</p><p>'+L().s3+'</p></section>'+helpBox(null)+'<section class="narrow"><h2>'+L().wanted+'</h2><div class="card">'+wantedList()+'</div></section>';wireCopy()}
+function about(){$('#main').innerHTML='<section class="narrow"><h1>'+L().about+'</h1>'+['a1','a2','a3','a4'].map(k=>'<p>'+L()[k]+'</p>').join('')+'</section>'}
+function results(q){const t=norm(q).split(/\s+/).filter(Boolean);const hit=IDX.filter(r=>{const h=norm(r[1]+' '+r[2]+' '+r[5]);return t.every(w=>h.includes(w))});
+ $('#main').innerHTML='<section><h2>'+hit.length+' '+L().found+'</h2>'+(hit.length?list(hit.slice(0,60))+(hit.length>60?'<p class="muted small">'+(hit.length-60)+' '+L().more+'</p>':''):'<div class="empty">'+L().none+'</div>')+'</section>'}
+function route(){const h=(location.hash||'#home').slice(1);const q=$('#q').value.trim();
+ const tab=h.startsWith('s-')?'surnames':h.startsWith('pl-')?'places':h.startsWith('story-')?'stories':h;setTabs(tab);
+ if(q){results(q);return}
+ if(h.startsWith('p-'))person(h.slice(2));else if(h.startsWith('tree-'))treeView(h.slice(5));else if(h==='line')lineView();else if(h==='surnames')surnames();else if(h.startsWith('s-'))surname(h.slice(2));
+ else if(h==='places')places();else if(h.startsWith('pl-'))places(parseInt(h.slice(3),10));else if(h==='stories')stories();else if(h.startsWith('story-'))stories(h.slice(6));
+ else if(h==='share')share();else if(h==='about')about();else home();window.scrollTo(0,0)}
+function setLang(l){lang=l;try{localStorage.setItem('vd-lang',l)}catch(e){}route()}
+$('#l-en').addEventListener('click',()=>setLang('en'));$('#l-fr').addEventListener('click',()=>setLang('fr'));
+$('#q').addEventListener('input',()=>route());
+window.addEventListener('hashchange',()=>{$('#q').value='';route()});
+(async()=>{try{lang=localStorage.getItem('vd-lang')||((navigator.language||'').startsWith('fr')?'fr':'en')}catch(e){}
+ try{[META,IDX]=await Promise.all([get('meta.json'),get('index.json')]);IDX.forEach(r=>{BY[r[0]]=r});
+  IDX.forEach(r=>{[r[6],r[7]].forEach(p=>{if(p)(KIDS[p]=KIDS[p]||[]).push(r[0])})});if(META.preview)$('#preview').hidden=false;route()}
+ catch(e){$('#main').innerHTML='<div class="empty">The family tree could not be loaded. Reload the page.</div>'}})();
+</script>
+</body>
+</html>
