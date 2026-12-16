@@ -1,4 +1,6 @@
 [
+["2026-12-16","I6222","Petronella Saey","_FSFTID"],
+["2026-12-16","I6221","Elisabeth Saey","_FSFTID"],
 ["2026-12-16","I6220","Joanna Hagens","_FSFTID"],
 ["2026-12-16","I6219","Pierre Saey","_FSFTID"],
 ["2026-12-16","I6114","Petronella Saeÿ","BIRT"],
@@ -24,6 +26,9 @@
 ["2026-12-16","I6137","Catharina Everaert","BIRT"],
 ["2026-12-16","I6210","Judoca Maria Strobbe","_FSFTID"],
 ["2026-12-16","I6209","Joanna Maria Strobbe","_FSFTID"],
+["2026-12-16","I462","Henricus van Duyse","NOTE-EDIT"],
+["2026-12-16","I462","Henricus van Duyse","NOTE-EDIT"],
+["2026-12-16","I462","Henricus van Duyse","NOTE-EDIT"],
 ["2026-12-16","I6072","Marie Joseph Lefranc","BURI"],
 ["2026-12-16","I6062","Anne Jeanne Deropsy","_FSFTID"],
 ["2026-12-16","I6063","Joseph Coquelet","_FSFTID"],
@@ -73,10 +78,5 @@
 ["2026-12-15","I6204","Marie Marguerite Rapaillerie","INDI"],
 ["2026-12-15","I6203","Anne Joseph Leclercq","_FSFTID"],
 ["2026-12-15","I6202","Charles Francois Leclercq","_FSFTID"],
-["2026-12-15","I6195","Regina Pilaete","_FSFTID"],
-["2026-12-15","I6194","Leopoldus Van Laethem","_FSFTID"],
-["2026-12-15","I6203","Anne Joseph Leclercq","PARENTS"],
-["2026-12-15","I6203","Anne Joseph Leclercq","INDI"],
-["2026-12-15","I6202","Charles Francois Leclercq","PARENTS"],
-["2026-12-15","I6202","Charles Francois Leclercq","INDI"]
+["2026-12-15","I6195","Regina Pilaete","_FSFTID"]
 ]
