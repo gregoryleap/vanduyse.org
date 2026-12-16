@@ -1,12 +1,12 @@
 # Van Duyse family history
 
-> The Van Duyse family tree: 5117 ancestors and relatives from Flanders, Hainaut and northern France over 31 generations. A fact checked against a record carries its source and a link to it. With photographs and stories; relatives are invited to add to it. Living people are not shown.
+> The Van Duyse family tree: 5125 ancestors and relatives from Flanders, Hainaut and northern France over 31 generations. A fact checked against a record carries its source and a link to it. With photographs and stories; relatives are invited to add to it. Living people are not shown.
 
 Every person has a plain page at https://vanduyse.org/p/<ID>/ (in French at https://vanduyse.org/fr/p/<ID>/, in Dutch at https://vanduyse.org/nl/p/<ID>/) with a summary in sentences, each fact with its source and a link to the record where it is online, the parents, spouses, children, brothers and sisters, and notes from the records. A fact that was checked against a civil or church register carries its source, the words of the record where they may be shown, and a link; a fact with no source comes from an older family tree and has not been checked yet, so treat it as a lead. To cite a page, give the person's name and the page address; the foot of the page gives the wording.
 
 ## Start here
 
-- [People by family name](https://vanduyse.org/people/): all 5117 people in 1665 family names, A to Z
+- [People by family name](https://vanduyse.org/people/): all 5125 people in 1669 family names, A to Z
 - [Direct line](https://vanduyse.org/line/): the direct ancestors, one generation after the other
 - [Places](https://vanduyse.org/places/): the people found in each town or village
 - [Stories](https://vanduyse.org/stories/): lives told from the records
