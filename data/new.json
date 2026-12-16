@@ -58,9 +58,10 @@
 ["2026-12-16","I6216","Isabella Joanna de Reuse","BIRT"],
 ["2026-12-16","I6216","Isabella Joanna de Reuse","BIRT"],
 ["2026-12-16","I6216","Isabella Joanna de Reuse","BAPM"],
-["2026-12-16","I6215","Joanna de Reuse","BIRT"],
-["2026-12-16","I6215","Joanna de Reuse","BIRT"],
-["2026-12-16","I6215","Joanna de Reuse","BAPM"],
+["2026-12-16","I6215","Catharina Joanna de Reuse","BIRT"],
+["2026-12-16","I6215","Catharina Joanna de Reuse","BIRT"],
+["2026-12-16","I6215","Catharina Joanna de Reuse","BAPM"],
+["2026-12-16","I6215","Catharina Joanna de Reuse","NAME"],
 ["2026-12-16","I6214","Joannes de Reuse","BAPM"],
 ["2026-12-16","I6207","Petrus Strobbe","BURI"],
 ["2026-12-16","I6207","Petrus Strobbe","BURI"],
@@ -77,6 +78,5 @@
 ["2026-12-15","I1063","Marie Marguerite Pichon","PARENTS"],
 ["2026-12-15","I6204","Marie Marguerite Rapaillerie","INDI"],
 ["2026-12-15","I6203","Anne Joseph Leclercq","_FSFTID"],
-["2026-12-15","I6202","Charles Francois Leclercq","_FSFTID"],
-["2026-12-15","I6195","Regina Pilaete","_FSFTID"]
+["2026-12-15","I6202","Charles Francois Leclercq","_FSFTID"]
 ]

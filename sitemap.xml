@@ -678,7 +678,7 @@
 <url><loc>https://vanduyse.org/p/I1029/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1030/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1031/</loc></url>
-<url><loc>https://vanduyse.org/p/I1032/</loc></url>
+<url><loc>https://vanduyse.org/p/I1032/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1033/</loc></url>
 <url><loc>https://vanduyse.org/p/I1034/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1035/</loc><lastmod>2026-12-06</lastmod></url>
@@ -1974,7 +1974,7 @@
 <url><loc>https://vanduyse.org/p/I2802/</loc></url>
 <url><loc>https://vanduyse.org/p/I2803/</loc></url>
 <url><loc>https://vanduyse.org/p/I2805/</loc></url>
-<url><loc>https://vanduyse.org/p/I2807/</loc></url>
+<url><loc>https://vanduyse.org/p/I2807/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/p/I2808/</loc></url>
 <url><loc>https://vanduyse.org/p/I2809/</loc></url>
 <url><loc>https://vanduyse.org/p/I2810/</loc></url>
@@ -5149,6 +5149,10 @@
 <url><loc>https://vanduyse.org/p/I6220/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6221/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6222/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://vanduyse.org/p/I6223/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/p/I6224/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/p/I6225/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/p/I6226/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/names/algrain/</loc></url>
@@ -5170,6 +5174,7 @@
 <url><loc>https://vanduyse.org/names/bar-sur-aube/</loc></url>
 <url><loc>https://vanduyse.org/names/barbette/</loc></url>
 <url><loc>https://vanduyse.org/names/bautier/</loc></url>
+<url><loc>https://vanduyse.org/names/bauwens/</loc></url>
 <url><loc>https://vanduyse.org/names/bavaria/</loc></url>
 <url><loc>https://vanduyse.org/names/bayeux/</loc></url>
 <url><loc>https://vanduyse.org/names/bekaert/</loc></url>
@@ -5856,6 +5861,7 @@
 <url><loc>https://vanduyse.org/places/ixelles/</loc></url>
 <url><loc>https://vanduyse.org/places/jelling/</loc></url>
 <url><loc>https://vanduyse.org/places/jemappes/</loc></url>
+<url><loc>https://vanduyse.org/places/kalken/</loc></url>
 <url><loc>https://vanduyse.org/places/kingston-upon-thames/</loc></url>
 <url><loc>https://vanduyse.org/places/korbeek-dijle/</loc></url>
 <url><loc>https://vanduyse.org/places/la-bataille/</loc></url>
@@ -6718,7 +6724,7 @@
 <url><loc>https://vanduyse.org/fr/p/I1029/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1030/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1031/</loc></url>
-<url><loc>https://vanduyse.org/fr/p/I1032/</loc></url>
+<url><loc>https://vanduyse.org/fr/p/I1032/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1033/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I1034/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1035/</loc><lastmod>2026-12-06</lastmod></url>
@@ -8014,7 +8020,7 @@
 <url><loc>https://vanduyse.org/fr/p/I2802/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I2803/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I2805/</loc></url>
-<url><loc>https://vanduyse.org/fr/p/I2807/</loc></url>
+<url><loc>https://vanduyse.org/fr/p/I2807/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I2808/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I2809/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I2810/</loc></url>
@@ -11189,6 +11195,10 @@
 <url><loc>https://vanduyse.org/fr/p/I6220/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6221/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6222/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I6223/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I6224/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I6225/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I6226/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/fr/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/algrain/</loc></url>
@@ -11210,6 +11220,7 @@
 <url><loc>https://vanduyse.org/fr/names/bar-sur-aube/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/barbette/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/bautier/</loc></url>
+<url><loc>https://vanduyse.org/fr/names/bauwens/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/bavaria/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/bayeux/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/bekaert/</loc></url>
@@ -11893,6 +11904,7 @@
 <url><loc>https://vanduyse.org/fr/places/ixelles/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/jelling/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/jemappes/</loc></url>
+<url><loc>https://vanduyse.org/fr/places/kalken/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/kingston-upon-thames/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/korbeek-dijle/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/la-bataille/</loc></url>
@@ -12755,7 +12767,7 @@
 <url><loc>https://vanduyse.org/nl/p/I1029/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1030/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1031/</loc></url>
-<url><loc>https://vanduyse.org/nl/p/I1032/</loc></url>
+<url><loc>https://vanduyse.org/nl/p/I1032/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1033/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I1034/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1035/</loc><lastmod>2026-12-06</lastmod></url>
@@ -14051,7 +14063,7 @@
 <url><loc>https://vanduyse.org/nl/p/I2802/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I2803/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I2805/</loc></url>
-<url><loc>https://vanduyse.org/nl/p/I2807/</loc></url>
+<url><loc>https://vanduyse.org/nl/p/I2807/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I2808/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I2809/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I2810/</loc></url>
@@ -17226,6 +17238,10 @@
 <url><loc>https://vanduyse.org/nl/p/I6220/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6221/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6222/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I6223/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I6224/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I6225/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I6226/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://vanduyse.org/nl/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/algrain/</loc></url>
@@ -17247,6 +17263,7 @@
 <url><loc>https://vanduyse.org/nl/names/bar-sur-aube/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/barbette/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/bautier/</loc></url>
+<url><loc>https://vanduyse.org/nl/names/bauwens/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/bavaria/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/bayeux/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/bekaert/</loc></url>
@@ -17930,6 +17947,7 @@
 <url><loc>https://vanduyse.org/nl/places/ixelles/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/jelling/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/jemappes/</loc></url>
+<url><loc>https://vanduyse.org/nl/places/kalken/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/kingston-upon-thames/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/korbeek-dijle/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/la-bataille/</loc></url>
