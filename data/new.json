@@ -43,16 +43,15 @@
 ["2026-12-21","I6309","Joannes Baptista Lippens","PARENTS"],
 ["2026-12-21","I6309","Joannes Baptista Lippens","INDI"],
 ["2026-12-21","I6250","Henricus Sestight","BIRT"],
-["2026-12-21","I3577","Joannes Baptista Lippens","DEAT"],
-["2026-12-21","I3577","Joannes Baptista Lippens","DEAT"],
+["2026-12-21","I3577","Joannes Lippens","DEAT"],
+["2026-12-21","I3577","Joannes Lippens","DEAT"],
 ["2026-12-21","I6300","Albertus Josephus Lippens","DEAT"],
 ["2026-12-21","I6300","Albertus Josephus Lippens","DEAT"],
 ["2026-12-21","I6299","Franciscus Lippens","DEAT"],
 ["2026-12-21","I6299","Franciscus Lippens","DEAT"],
 ["2026-12-21","I1101","Joannes Baptista Lippens","DEAT"],
-["2026-12-21","I3577","Joannes Baptista Lippens","NAME"],
-["2026-12-21","I3577","Joannes Baptista Lippens","BIRT"],
-["2026-12-21","I3577","Joannes Baptista Lippens","BIRT"],
+["2026-12-21","I3577","Joannes Lippens","BIRT"],
+["2026-12-21","I3577","Joannes Lippens","BIRT"],
 ["2026-12-21","I6304","Juliana Joanna Rumfels","INDI"],
 ["2026-12-21","I6302","Clementia Platel","INDI"],
 ["2026-12-21","I6301","Clementina Lippens","PARENTS"],
@@ -78,5 +77,6 @@
 ["2026-12-21","I6294","Coleta Hessens","PARENTS"],
 ["2026-12-21","I6294","Coleta Hessens","INDI"],
 ["2026-12-21","I6293","Constantinus Hessens","PARENTS"],
-["2026-12-21","I6293","Constantinus Hessens","INDI"]
+["2026-12-21","I6293","Constantinus Hessens","INDI"],
+["2026-12-21","I6292","Joanna Hessens","PARENTS"]
 ]
