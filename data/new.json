@@ -1,4 +1,12 @@
 [
+["2026-12-23","I7178","Jeannette Lambertine Josephine Renand","DEAT"],
+["2026-12-23","I7178","Jeannette Lambertine Josephine Renand","BIRT"],
+["2026-12-23","I7175","Pierre Joseph Renand","BIRT"],
+["2026-12-23","I7179","Marie Estelle Henriette Renand","BIRT"],
+["2026-12-23","I7176","Henri François Joseph Renand","DEAT"],
+["2026-12-23","I7176","Henri François Joseph Renand","BIRT"],
+["2026-12-23","I1477","Marie Anne Renand","BIRT"],
+["2026-12-23","I7189","Fernandus Andreas Ludovicus Nauts","_FSFTID"],
 ["2026-12-23","I7188","Coleta Clara Francisca Somers","_FSFTID"],
 ["2026-12-23","I7187","Guilielmus Nauts","_FSFTID"],
 ["2026-12-23","I7191","Anna Thérèse Adèle Nauts","_FSFTID"],
@@ -70,13 +78,5 @@
 ["2026-12-23","I1477","Marie Anne Renand","BIRT"],
 ["2026-12-23","I1495","Anne Marie Joseph Lenoire","DEAT"],
 ["2026-12-23","I1492","Jean Joseph Renand","DEAT"],
-["2026-12-23","I1483","Marie Joseph Fassin","DEAT"],
-["2026-12-23","I1483","Marie Joseph Fassin","DEAT"],
-["2026-12-23","I1482","Pierre Joseph Renand","DEAT"],
-["2026-12-23","I1482","Pierre Joseph Renand","DEAT"],
-["2026-12-23","I1483","Marie Joseph Fassin","BIRT"],
-["2026-12-23","I1483","Marie Joseph Fassin","BIRT"],
-["2026-12-23","I1482","Pierre Joseph Renand","BIRT"],
-["2026-12-23","I1482","Pierre Joseph Renand","BIRT"],
-["2026-12-23","I7156","Sifrinus Foncke","_FSFTID"]
+["2026-12-23","I1483","Marie Joseph Fassin","DEAT"]
 ]
