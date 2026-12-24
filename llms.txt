@@ -6,7 +6,7 @@ Every person has a plain page at https://vanduyse.org/p/<ID>/ (in French at http
 
 ## Start here
 
-- [People by family name](https://vanduyse.org/people/): all 6381 people in 1973 family names, A to Z
+- [People by family name](https://vanduyse.org/people/): all 6381 people in 1974 family names, A to Z
 - [Direct line](https://vanduyse.org/line/): the direct ancestors, one generation after the other
 - [Places](https://vanduyse.org/places/): the people found in each town or village
 - [Stories](https://vanduyse.org/stories/): lives told from the records
