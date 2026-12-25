@@ -1,4 +1,9 @@
 [
+["2026-12-25","I3637","Egidius van D'Huyse","BAPM"],
+["2026-12-24","I3637","Egidius van D'Huyse","BAPM"],
+["2026-12-24","I3638","Catharina van D'Huysen","_FSFTID"],
+["2026-12-24","I3637","Egidius van D'Huyse","_FSFTID"],
+["2026-12-24","I3636","Anna van D'Huyse","_FSFTID"],
 ["2026-12-24","I6037","Maria Theresia Rosseel","_FSFTID"],
 ["2026-12-24","I6036","Josephus Poppe","_FSFTID"],
 ["2026-12-24","I7247","Maria Pensaert","_FSFTID"],
@@ -73,10 +78,5 @@
 ["2026-12-24","I7235","Petrus Bauwens","_FSFTID"],
 ["2026-12-24","I7232","André Joseph Renaud","_FSFTID"],
 ["2026-12-24","I7234","Pierre Renaud","_FSFTID"],
-["2026-12-24","I7239","Livinus Bauwens","PARENTS"],
-["2026-12-24","I7239","Livinus Bauwens","INDI"],
-["2026-12-24","I7238","Paschasia Bauwens","PARENTS"],
-["2026-12-24","I7238","Paschasia Bauwens","INDI"],
-["2026-12-24","I7237","Elisabeth Bauwens","PARENTS"],
-["2026-12-24","I7237","Elisabeth Bauwens","INDI"]
+["2026-12-24","I7239","Livinus Bauwens","PARENTS"]
 ]
