@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://vanduyse.org/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/p/I8/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/p/I9/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/p/I12/</loc></url>
@@ -5476,7 +5476,7 @@
 <url><loc>https://vanduyse.org/p/I6312/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6313/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6314/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/p/I6315/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/p/I6315/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6316/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6317/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6318/</loc><lastmod>2026-12-25</lastmod></url>
@@ -6407,6 +6407,15 @@
 <url><loc>https://vanduyse.org/p/I7249/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7250/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7251/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7252/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7253/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7254/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7255/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7256/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7257/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7258/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7259/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7260/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/names/algrain/</loc></url>
@@ -6523,6 +6532,7 @@
 <url><loc>https://vanduyse.org/names/cougneau/</loc></url>
 <url><loc>https://vanduyse.org/names/count-of-provence/</loc></url>
 <url><loc>https://vanduyse.org/names/couture/</loc></url>
+<url><loc>https://vanduyse.org/names/craeye/</loc></url>
 <url><loc>https://vanduyse.org/names/crepon/</loc></url>
 <url><loc>https://vanduyse.org/names/crispin/</loc></url>
 <url><loc>https://vanduyse.org/names/croisier/</loc></url>
@@ -7119,12 +7129,12 @@
 <url><loc>https://vanduyse.org/names/worms/</loc></url>
 <url><loc>https://vanduyse.org/names/zaman/</loc></url>
 <url><loc>https://vanduyse.org/names/zippel/</loc></url>
-<url><loc>https://vanduyse.org/people/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/people/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/stories/henri-van-duyse/</loc></url>
 <url><loc>https://vanduyse.org/stories/henri-van-duyse-words-for-music/</loc></url>
 <url><loc>https://vanduyse.org/stories/father-salesius-van-duyse/</loc></url>
 <url><loc>https://vanduyse.org/stories/the-first-van-duyse-of-lokeren/</loc></url>
-<url><loc>https://vanduyse.org/stories/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/stories/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/places/aachen/</loc></url>
 <url><loc>https://vanduyse.org/places/aalst/</loc></url>
 <url><loc>https://vanduyse.org/places/abbaye-saint-bertin/</loc></url>
@@ -7270,6 +7280,7 @@
 <url><loc>https://vanduyse.org/places/jelling/</loc></url>
 <url><loc>https://vanduyse.org/places/jemappes/</loc></url>
 <url><loc>https://vanduyse.org/places/kalken/</loc></url>
+<url><loc>https://vanduyse.org/places/kerkem/</loc></url>
 <url><loc>https://vanduyse.org/places/kingston-upon-thames/</loc></url>
 <url><loc>https://vanduyse.org/places/koolkerke/</loc></url>
 <url><loc>https://vanduyse.org/places/korbeek-dijle/</loc></url>
@@ -7467,9 +7478,9 @@
 <url><loc>https://vanduyse.org/places/zomergem/</loc></url>
 <url><loc>https://vanduyse.org/places/zutphen/</loc></url>
 <url><loc>https://vanduyse.org/places/zwijnaarde/</loc></url>
-<url><loc>https://vanduyse.org/places/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/line/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/about/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/places/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/line/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/about/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I8/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I9/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I12/</loc></url>
@@ -12945,7 +12956,7 @@
 <url><loc>https://vanduyse.org/fr/p/I6312/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6313/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6314/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I6315/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I6315/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6316/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6317/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6318/</loc><lastmod>2026-12-25</lastmod></url>
@@ -13876,6 +13887,15 @@
 <url><loc>https://vanduyse.org/fr/p/I7249/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7250/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7251/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7252/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7253/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7254/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7255/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7256/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7257/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7258/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7259/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7260/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/algrain/</loc></url>
@@ -13992,6 +14012,7 @@
 <url><loc>https://vanduyse.org/fr/names/cougneau/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/count-of-provence/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/couture/</loc></url>
+<url><loc>https://vanduyse.org/fr/names/craeye/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/crepon/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/crispin/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/croisier/</loc></url>
@@ -14588,8 +14609,8 @@
 <url><loc>https://vanduyse.org/fr/names/worms/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/zaman/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/zippel/</loc></url>
-<url><loc>https://vanduyse.org/fr/people/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/fr/stories/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/fr/people/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/stories/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/places/aachen/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/aalst/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/abbaye-saint-bertin/</loc></url>
@@ -14735,6 +14756,7 @@
 <url><loc>https://vanduyse.org/fr/places/jelling/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/jemappes/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/kalken/</loc></url>
+<url><loc>https://vanduyse.org/fr/places/kerkem/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/kingston-upon-thames/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/koolkerke/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/korbeek-dijle/</loc></url>
@@ -14932,9 +14954,9 @@
 <url><loc>https://vanduyse.org/fr/places/zomergem/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/zutphen/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/zwijnaarde/</loc></url>
-<url><loc>https://vanduyse.org/fr/places/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/fr/line/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/fr/about/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/fr/places/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/line/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/about/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I8/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I9/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I12/</loc></url>
@@ -20410,7 +20432,7 @@
 <url><loc>https://vanduyse.org/nl/p/I6312/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6313/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6314/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I6315/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I6315/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6316/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6317/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6318/</loc><lastmod>2026-12-25</lastmod></url>
@@ -21341,6 +21363,15 @@
 <url><loc>https://vanduyse.org/nl/p/I7249/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7250/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7251/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7252/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7253/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7254/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7255/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7256/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7257/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7258/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7259/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7260/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/algrain/</loc></url>
@@ -21457,6 +21488,7 @@
 <url><loc>https://vanduyse.org/nl/names/cougneau/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/count-of-provence/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/couture/</loc></url>
+<url><loc>https://vanduyse.org/nl/names/craeye/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/crepon/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/crispin/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/croisier/</loc></url>
@@ -22053,8 +22085,8 @@
 <url><loc>https://vanduyse.org/nl/names/worms/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/zaman/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/zippel/</loc></url>
-<url><loc>https://vanduyse.org/nl/people/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/nl/stories/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/nl/people/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/stories/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/places/aachen/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/aalst/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/abbaye-saint-bertin/</loc></url>
@@ -22200,6 +22232,7 @@
 <url><loc>https://vanduyse.org/nl/places/jelling/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/jemappes/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/kalken/</loc></url>
+<url><loc>https://vanduyse.org/nl/places/kerkem/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/kingston-upon-thames/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/koolkerke/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/korbeek-dijle/</loc></url>
@@ -22397,9 +22430,9 @@
 <url><loc>https://vanduyse.org/nl/places/zomergem/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/zutphen/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/zwijnaarde/</loc></url>
-<url><loc>https://vanduyse.org/nl/places/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/nl/line/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/nl/about/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/fr/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/nl/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/nl/places/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/line/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/about/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/fr/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://vanduyse.org/nl/</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
