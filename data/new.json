@@ -1,4 +1,9 @@
 [
+["2026-12-27","I7421","Catharina Baert","_FSFTID"],
+["2026-12-27","I7421","Catharina Baert","DEAT"],
+["2026-12-27","I7421","Catharina Baert","DEAT"],
+["2026-12-27","I7431","Anna Saman","_FSFTID"],
+["2026-12-27","I6020","Judocus Zaman","NOTE-EDIT"],
 ["2026-12-27","I6020","Judocus Zaman","PARENTS"],
 ["2026-12-27","I7431","Anna Saman","INDI"],
 ["2026-12-27","I6020","Judocus Zaman","CHR"],
@@ -73,10 +78,5 @@
 ["2026-12-27","I864","Josine Petronille Bernaerdts","BIRT"],
 ["2026-12-27","I864","Josine Petronille Bernaerdts","BIRT"],
 ["2026-12-27","I863","Isabelle Bernaerdts","BIRT"],
-["2026-12-27","I863","Isabelle Bernaerdts","BIRT"],
-["2026-12-27","I863","Isabelle Bernaerdts","CHR"],
-["2026-12-27","I863","Isabelle Bernaerdts","CHR"],
-["2026-12-27","I862","Marie Margerite Bernaerdts","BIRT"],
-["2026-12-27","I862","Marie Margerite Bernaerdts","CHR"],
-["2026-12-27","I862","Marie Margerite Bernaerdts","CHR"]
+["2026-12-27","I863","Isabelle Bernaerdts","BIRT"]
 ]
