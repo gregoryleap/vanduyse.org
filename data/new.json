@@ -1,4 +1,6 @@
 [
+["2026-12-28","I20","Jozef Maria Hendrick van Duyse","DEAT"],
+["2026-12-28","I3656","Catharina Vlaeminck","NAME"],
 ["2026-12-27","I7505","Cornelius Vlaeminck","BIRT"],
 ["2026-12-27","I7505","Cornelius Vlaeminck","BIRT"],
 ["2026-12-27","I7505","Cornelius Vlaeminck","BAPM"],
@@ -6,11 +8,11 @@
 ["2026-12-27","I7505","Cornelius Vlaeminck","PARENTS"],
 ["2026-12-27","I7509","Petronilla Vande Velde","INDI"],
 ["2026-12-27","I7508","Joannes Vlaeminck","INDI"],
-["2026-12-27","I3656","Catharina Vlyminck","BIRT"],
-["2026-12-27","I3656","Catharina Vlyminck","BIRT"],
-["2026-12-27","I3656","Catharina Vlyminck","BAPM"],
-["2026-12-27","I3656","Catharina Vlyminck","BAPM"],
-["2026-12-27","I3656","Catharina Vlyminck","PARENTS"],
+["2026-12-27","I3656","Catharina Vlaeminck","BIRT"],
+["2026-12-27","I3656","Catharina Vlaeminck","BIRT"],
+["2026-12-27","I3656","Catharina Vlaeminck","BAPM"],
+["2026-12-27","I3656","Catharina Vlaeminck","BAPM"],
+["2026-12-27","I3656","Catharina Vlaeminck","PARENTS"],
 ["2026-12-27","I7506","Joanna Maria Janssens","INDI"],
 ["2026-12-27","I7505","Cornelius Vlaeminck","INDI"],
 ["2026-12-27","I7307","Joanna van Duyse","BIRT"],
@@ -76,7 +78,5 @@
 ["2026-12-27","I7484","Michael Raes","INDI"],
 ["2026-12-27","I841","Jeanne Catherine Raes","BIRT"],
 ["2026-12-27","I841","Jeanne Catherine Raes","PARENTS"],
-["2026-12-27","I7483","Elisabeth De Loore","INDI"],
-["2026-12-27","I7482","Joannes Raes","INDI"],
-["2026-12-27","I3899","Jeanne Buys","NAME"]
+["2026-12-27","I7483","Elisabeth De Loore","INDI"]
 ]
