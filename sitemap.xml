@@ -217,8 +217,8 @@
 <url><loc>https://vanduyse.org/p/I255/</loc></url>
 <url><loc>https://vanduyse.org/p/I256/</loc></url>
 <url><loc>https://vanduyse.org/p/I257/</loc></url>
-<url><loc>https://vanduyse.org/p/I258/</loc></url>
-<url><loc>https://vanduyse.org/p/I259/</loc></url>
+<url><loc>https://vanduyse.org/p/I258/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/p/I259/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/p/I260/</loc></url>
 <url><loc>https://vanduyse.org/p/I261/</loc></url>
 <url><loc>https://vanduyse.org/p/I264/</loc></url>
@@ -261,8 +261,8 @@
 <url><loc>https://vanduyse.org/p/I349/</loc></url>
 <url><loc>https://vanduyse.org/p/I350/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I351/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/p/I355/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/p/I356/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/p/I355/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/p/I356/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/p/I360/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I361/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/p/I362/</loc><lastmod>2026-12-25</lastmod></url>
@@ -5946,7 +5946,7 @@
 <url><loc>https://vanduyse.org/p/I6783/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6784/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6785/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/p/I6786/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/p/I6786/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6787/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6788/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/p/I6789/</loc><lastmod>2026-12-22</lastmod></url>
@@ -6457,7 +6457,7 @@
 <url><loc>https://vanduyse.org/p/I7298/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7299/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7300/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/p/I7301/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7301/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7302/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7303/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7304/</loc><lastmod>2026-12-27</lastmod></url>
@@ -6474,7 +6474,7 @@
 <url><loc>https://vanduyse.org/p/I7315/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7316/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7317/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/p/I7318/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7318/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7319/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7320/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7321/</loc><lastmod>2026-12-27</lastmod></url>
@@ -6656,6 +6656,8 @@
 <url><loc>https://vanduyse.org/p/I7506/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7508/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7509/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7510/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7511/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/names/algrain/</loc></url>
@@ -7965,8 +7967,8 @@
 <url><loc>https://vanduyse.org/fr/p/I255/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I256/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I257/</loc></url>
-<url><loc>https://vanduyse.org/fr/p/I258/</loc></url>
-<url><loc>https://vanduyse.org/fr/p/I259/</loc></url>
+<url><loc>https://vanduyse.org/fr/p/I258/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I259/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I260/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I261/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I264/</loc></url>
@@ -8009,8 +8011,8 @@
 <url><loc>https://vanduyse.org/fr/p/I349/</loc></url>
 <url><loc>https://vanduyse.org/fr/p/I350/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I351/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I355/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I356/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I355/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I356/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I360/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I361/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I362/</loc><lastmod>2026-12-25</lastmod></url>
@@ -13694,7 +13696,7 @@
 <url><loc>https://vanduyse.org/fr/p/I6783/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6784/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6785/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I6786/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I6786/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6787/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6788/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I6789/</loc><lastmod>2026-12-22</lastmod></url>
@@ -14205,7 +14207,7 @@
 <url><loc>https://vanduyse.org/fr/p/I7298/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7299/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7300/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I7301/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7301/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7302/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7303/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7304/</loc><lastmod>2026-12-27</lastmod></url>
@@ -14222,7 +14224,7 @@
 <url><loc>https://vanduyse.org/fr/p/I7315/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7316/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7317/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I7318/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7318/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7319/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7320/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7321/</loc><lastmod>2026-12-27</lastmod></url>
@@ -14404,6 +14406,8 @@
 <url><loc>https://vanduyse.org/fr/p/I7506/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7508/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7509/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7510/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7511/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/fr/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/algrain/</loc></url>
@@ -15709,8 +15713,8 @@
 <url><loc>https://vanduyse.org/nl/p/I255/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I256/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I257/</loc></url>
-<url><loc>https://vanduyse.org/nl/p/I258/</loc></url>
-<url><loc>https://vanduyse.org/nl/p/I259/</loc></url>
+<url><loc>https://vanduyse.org/nl/p/I258/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I259/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I260/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I261/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I264/</loc></url>
@@ -15753,8 +15757,8 @@
 <url><loc>https://vanduyse.org/nl/p/I349/</loc></url>
 <url><loc>https://vanduyse.org/nl/p/I350/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I351/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I355/</loc><lastmod>2026-12-25</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I356/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I355/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I356/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I360/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I361/</loc><lastmod>2026-12-25</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I362/</loc><lastmod>2026-12-25</lastmod></url>
@@ -21438,7 +21442,7 @@
 <url><loc>https://vanduyse.org/nl/p/I6783/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6784/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6785/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I6786/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I6786/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6787/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6788/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I6789/</loc><lastmod>2026-12-22</lastmod></url>
@@ -21949,7 +21953,7 @@
 <url><loc>https://vanduyse.org/nl/p/I7298/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7299/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7300/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I7301/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7301/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7302/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7303/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7304/</loc><lastmod>2026-12-27</lastmod></url>
@@ -21966,7 +21970,7 @@
 <url><loc>https://vanduyse.org/nl/p/I7315/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7316/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7317/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I7318/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7318/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7319/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7320/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7321/</loc><lastmod>2026-12-27</lastmod></url>
@@ -22148,6 +22152,8 @@
 <url><loc>https://vanduyse.org/nl/p/I7506/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7508/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7509/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7510/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7511/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/nl/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/alerade/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/algrain/</loc></url>
