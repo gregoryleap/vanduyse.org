@@ -1,4 +1,15 @@
 [
+["2026-12-27","I1138","Agnes van Ryver","_FSFTID"],
+["2026-12-27","I1027","Jacques Francois Delhaye","_FSFTID"],
+["2026-12-27","I1016","Menard Deschepper","_FSFTID"],
+["2026-12-27","I532","Louis Joseph Leonard","BIRT"],
+["2026-12-27","I532","Louis Joseph Leonard","BIRT"],
+["2026-12-27","I1193","Anne Marie Leonard","BIRT"],
+["2026-12-27","I1462","Maria Ludovicus Zaman","BIRT"],
+["2026-12-27","I1461","Josephus Ludovicus Zaman","BIRT"],
+["2026-12-27","I1455","Charles Louis Zaman","BIRT"],
+["2026-12-27","I1455","Charles Louis Zaman","DEAT"],
+["2026-12-27","I1455","Charles Louis Zaman","DEAT"],
 ["2026-12-27","I7341","Bernardus van Duyse","DEAT"],
 ["2026-12-27","I7341","Bernardus van Duyse","DEAT"],
 ["2026-12-27","I7341","Bernardus van Duyse","BAPM"],
@@ -67,16 +78,5 @@
 ["2026-12-27","I7463","Joannes Sappe","INDI"],
 ["2026-12-27","I7462","Elisabeth Sappe","INDI"],
 ["2026-12-27","I7461","Petrus Michiels","INDI"],
-["2026-12-27","I7450","Egidius van den Vivere","PARENTS"],
-["2026-12-27","I7459","Elisabeth Walraven","INDI"],
-["2026-12-27","I7460","Petrus van den Vivere","INDI"],
-["2026-12-27","I7040","Lauryne van den Vivere","PARENTS"],
-["2026-12-27","I7457","Elisabeth Poppe","PARENTS"],
-["2026-12-27","I7452","Agnes Rools","INDI"],
-["2026-12-27","I7451","Joannes Poppe","INDI"],
-["2026-12-27","I7457","Elisabeth Poppe","INDI"],
-["2026-12-27","I7450","Egidius van den Vivere","INDI"],
-["2026-12-27","I7446","Maria van de Velde","_FSFTID"],
-["2026-12-27","I7385","Joannes van de Velde","_FSFTID"],
-["2026-12-27","I7375","Joanna van de Velde","_FSFTID"]
+["2026-12-27","I7450","Egidius van den Vivere","PARENTS"]
 ]
