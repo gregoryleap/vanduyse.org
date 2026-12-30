@@ -7,8 +7,8 @@
 <url><loc>https://vanduyse.org/p/I12/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/p/I13/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/p/I15/</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://vanduyse.org/p/I20/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://vanduyse.org/p/I21/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/p/I20/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I21/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/p/I22/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/p/I23/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/p/I24/</loc><lastmod>2026-12-29</lastmod></url>
@@ -921,7 +921,7 @@
 <url><loc>https://vanduyse.org/p/I1134/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1135/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1136/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://vanduyse.org/p/I1137/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/p/I1137/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1138/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1139/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://vanduyse.org/p/I1140/</loc><lastmod>2026-12-29</lastmod></url>
@@ -6684,8 +6684,8 @@
 <url><loc>https://vanduyse.org/p/I7497/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7498/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7499/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/p/I7500/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/p/I7501/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7500/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7501/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7502/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7503/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7505/</loc><lastmod>2026-12-29</lastmod></url>
@@ -7016,6 +7016,13 @@
 <url><loc>https://vanduyse.org/p/I7839/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7840/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/p/I7841/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7842/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7843/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7844/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7845/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7846/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7847/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/p/I7848/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/names/abbeel/</loc></url>
 <url><loc>https://vanduyse.org/names/alerade/</loc></url>
@@ -7221,6 +7228,7 @@
 <url><loc>https://vanduyse.org/names/de-gatinais/</loc></url>
 <url><loc>https://vanduyse.org/names/de-geradon/</loc></url>
 <url><loc>https://vanduyse.org/names/de-gerny/</loc></url>
+<url><loc>https://vanduyse.org/names/de-geyter/</loc></url>
 <url><loc>https://vanduyse.org/names/de-gheest/</loc></url>
 <url><loc>https://vanduyse.org/names/de-gouy/</loc></url>
 <url><loc>https://vanduyse.org/names/de-groote/</loc></url>
@@ -8028,6 +8036,7 @@
 <url><loc>https://vanduyse.org/places/norway/</loc></url>
 <url><loc>https://vanduyse.org/places/oise/</loc></url>
 <url><loc>https://vanduyse.org/places/oostakker/</loc></url>
+<url><loc>https://vanduyse.org/places/oosterzele/</loc></url>
 <url><loc>https://vanduyse.org/places/orkney-islands/</loc></url>
 <url><loc>https://vanduyse.org/places/orleans/</loc></url>
 <url><loc>https://vanduyse.org/places/oudegem/</loc></url>
@@ -8157,8 +8166,8 @@
 <url><loc>https://vanduyse.org/fr/p/I12/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I13/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I15/</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I20/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I21/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I20/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I21/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I22/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I23/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I24/</loc><lastmod>2026-12-29</lastmod></url>
@@ -9071,7 +9080,7 @@
 <url><loc>https://vanduyse.org/fr/p/I1134/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1135/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1136/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I1137/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I1137/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1138/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1139/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I1140/</loc><lastmod>2026-12-29</lastmod></url>
@@ -14834,8 +14843,8 @@
 <url><loc>https://vanduyse.org/fr/p/I7497/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7498/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7499/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I7500/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/fr/p/I7501/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7500/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7501/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7502/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7503/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7505/</loc><lastmod>2026-12-29</lastmod></url>
@@ -15166,6 +15175,13 @@
 <url><loc>https://vanduyse.org/fr/p/I7839/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7840/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/fr/p/I7841/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7842/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7843/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7844/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7845/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7846/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7847/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/fr/p/I7848/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/fr/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/abbeel/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/alerade/</loc></url>
@@ -15371,6 +15387,7 @@
 <url><loc>https://vanduyse.org/fr/names/de-gatinais/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/de-geradon/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/de-gerny/</loc></url>
+<url><loc>https://vanduyse.org/fr/names/de-geyter/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/de-gheest/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/de-gouy/</loc></url>
 <url><loc>https://vanduyse.org/fr/names/de-groote/</loc></url>
@@ -16175,6 +16192,7 @@
 <url><loc>https://vanduyse.org/fr/places/norway/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/oise/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/oostakker/</loc></url>
+<url><loc>https://vanduyse.org/fr/places/oosterzele/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/orkney-islands/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/orleans/</loc></url>
 <url><loc>https://vanduyse.org/fr/places/oudegem/</loc></url>
@@ -16304,8 +16322,8 @@
 <url><loc>https://vanduyse.org/nl/p/I12/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I13/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I15/</loc><lastmod>2026-12-29</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I20/</loc><lastmod>2026-12-28</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I21/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I20/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I21/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I22/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I23/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I24/</loc><lastmod>2026-12-29</lastmod></url>
@@ -17218,7 +17236,7 @@
 <url><loc>https://vanduyse.org/nl/p/I1134/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1135/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1136/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I1137/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I1137/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1138/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1139/</loc><lastmod>2026-12-21</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I1140/</loc><lastmod>2026-12-29</lastmod></url>
@@ -22981,8 +22999,8 @@
 <url><loc>https://vanduyse.org/nl/p/I7497/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7498/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7499/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I7500/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://vanduyse.org/nl/p/I7501/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7500/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7501/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7502/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7503/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7505/</loc><lastmod>2026-12-29</lastmod></url>
@@ -23313,6 +23331,13 @@
 <url><loc>https://vanduyse.org/nl/p/I7839/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7840/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/nl/p/I7841/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7842/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7843/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7844/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7845/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7846/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7847/</loc><lastmod>2026-12-30</lastmod></url>
+<url><loc>https://vanduyse.org/nl/p/I7848/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://vanduyse.org/nl/names/aachen/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/abbeel/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/alerade/</loc></url>
@@ -23518,6 +23543,7 @@
 <url><loc>https://vanduyse.org/nl/names/de-gatinais/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/de-geradon/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/de-gerny/</loc></url>
+<url><loc>https://vanduyse.org/nl/names/de-geyter/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/de-gheest/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/de-gouy/</loc></url>
 <url><loc>https://vanduyse.org/nl/names/de-groote/</loc></url>
@@ -24322,6 +24348,7 @@
 <url><loc>https://vanduyse.org/nl/places/norway/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/oise/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/oostakker/</loc></url>
+<url><loc>https://vanduyse.org/nl/places/oosterzele/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/orkney-islands/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/orleans/</loc></url>
 <url><loc>https://vanduyse.org/nl/places/oudegem/</loc></url>
