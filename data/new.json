@@ -1,4 +1,12 @@
 [
+["2026-12-31","I7961","Andreas van der Sijpt","_FSFTID"],
+["2026-12-31","I7960","Anna Bylevinck","_FSFTID"],
+["2026-12-31","I7959","Balduinus van der Sijpt","_FSFTID"],
+["2026-12-31","I7968","Josephus Bernardus Mertens","BIRT"],
+["2026-12-31","I7966","Cornelius Mertens","BIRT"],
+["2026-12-31","I7970","Joanna Celens","BIRT"],
+["2026-12-31","I7970","Joanna Celens","BIRT"],
+["2026-12-31","I7970","Joanna Celens","BIRT"],
 ["2026-12-31","I7978","Michel de Lovinfosse","PARENTS"],
 ["2026-12-31","I7978","Michel de Lovinfosse","INDI"],
 ["2026-12-31","I7977","Thiry de Lovinfosse","PARENTS"],
@@ -70,13 +78,5 @@
 ["2026-12-31","I7941","Nicolas Joseph Poly","_FSFTID"],
 ["2026-12-31","I7940","Jacques Joseph Pamart","_FSFTID"],
 ["2026-12-31","I7939","Marie Marguerite Rosalie Josephe Poly","_FSFTID"],
-["2026-12-31","I7955","Catherine Paternotte","_FSFTID"],
-["2026-12-31","I7938","Jeanne Catherine Josephe Paul","_FSFTID"],
-["2026-12-31","I7937","Jacques Joseph Poly","_FSFTID"],
-["2026-12-31","I7888","Marie Marguerite Seulfort","_FSFTID"],
-["2026-12-31","I7887","Jean Michel Poly","_FSFTID"],
-["2026-12-31","I3645","Michael van Duyse","DEAT"],
-["2026-12-31","I3645","Michael van Duyse","DEAT"],
-["2026-12-31","I7958","Petronella van der Sijpt","PARENTS"],
-["2026-12-31","I7958","Petronella van der Sijpt","INDI"]
+["2026-12-31","I7955","Catherine Paternotte","_FSFTID"]
 ]
