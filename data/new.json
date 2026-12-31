@@ -1,4 +1,14 @@
 [
+["2026-12-31","I3645","Michael van Duyse","DEAT"],
+["2026-12-31","I3645","Michael van Duyse","DEAT"],
+["2026-12-31","I7958","Petronella van der Sijpt","PARENTS"],
+["2026-12-31","I7958","Petronella van der Sijpt","INDI"],
+["2026-12-31","I7957","Jacoba van der Sijpt","PARENTS"],
+["2026-12-31","I7957","Jacoba van der Sijpt","INDI"],
+["2026-12-31","I7956","Egidius van der Sijpt","PARENTS"],
+["2026-12-31","I7956","Egidius van der Sijpt","INDI"],
+["2026-12-31","I7823","Petrus van der Sijpt","DEAT"],
+["2026-12-31","I7823","Petrus van der Sijpt","DEAT"],
 ["2026-12-31","I7954","Jacques Guiot","_FSFTID"],
 ["2026-12-31","I7954","Jacques Guiot","DEAT"],
 ["2026-12-31","I7954","Jacques Guiot","DEAT"],
@@ -68,15 +78,5 @@
 ["2026-12-30","I7943","Pierre Ignace Guiot","PARENTS"],
 ["2026-12-30","I7943","Pierre Ignace Guiot","INDI"],
 ["2026-12-30","I7942","Marie Angélique Josephe Guiot","PARENTS"],
-["2026-12-30","I7942","Marie Angélique Josephe Guiot","INDI"],
-["2026-12-30","I7941","Nicolas Joseph Poly","PARENTS"],
-["2026-12-30","I7941","Nicolas Joseph Poly","INDI"],
-["2026-12-30","I7940","Jacques Joseph Pamart","INDI"],
-["2026-12-30","I7939","Marie Marguerite Rosalie Josephe Poly","PARENTS"],
-["2026-12-30","I7939","Marie Marguerite Rosalie Josephe Poly","INDI"],
-["2026-12-30","I7938","Jeanne Catherine Josephe Paul","INDI"],
-["2026-12-30","I7937","Jacques Joseph Poly","PARENTS"],
-["2026-12-30","I7937","Jacques Joseph Poly","INDI"],
-["2026-12-30","I7888","Marie Marguerite Seulfort","DEAT"],
-["2026-12-30","I7888","Marie Marguerite Seulfort","DEAT"]
+["2026-12-30","I7942","Marie Angélique Josephe Guiot","INDI"]
 ]
