@@ -1,4 +1,11 @@
 [
+["2026-12-31","I7958","Petronella van der Sijpt","_FSFTID"],
+["2026-12-31","I7961","Andreas van der Sijpt","PARENTS"],
+["2026-12-31","I7961","Andreas van der Sijpt","INDI"],
+["2026-12-31","I7819","Guilielma van der Sijpt","PARENTS"],
+["2026-12-31","I7823","Petrus van der Sijpt","PARENTS"],
+["2026-12-31","I7960","Anna Bylevinck","INDI"],
+["2026-12-31","I7959","Balduinus van der Sijpt","INDI"],
 ["2026-12-31","I7822","Petrus Reijniers","DEAT"],
 ["2026-12-31","I7822","Petrus Reijniers","DEAT"],
 ["2026-12-31","I7958","Petronella van der Sijpt","BAPM"],
@@ -71,12 +78,5 @@
 ["2026-12-30","I7950","Henri Diercken","INDI"],
 ["2026-12-30","I7946","Godefroid Diercken","PARENTS"],
 ["2026-12-30","I7946","Godefroid Diercken","INDI"],
-["2026-12-30","I7945","Marie Corbeau","INDI"],
-["2026-12-30","I7944","Henri Diercken","INDI"],
-["2026-12-30","I7891","Marie Diercken","NOTE-EDIT"],
-["2026-12-30","I7891","Marie Diercken","DEAT"],
-["2026-12-30","I7891","Marie Diercken","RECORD"],
-["2026-12-30","I7804","Henri de Lovinfosse","NOTE-EDIT"],
-["2026-12-30","I7893","Henri de Lovinfosse","NOTE-EDIT"],
-["2026-12-30","I7893","Henri de Lovinfosse","NOTE-EDIT"]
+["2026-12-30","I7945","Marie Corbeau","INDI"]
 ]
