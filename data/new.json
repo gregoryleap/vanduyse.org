@@ -1,4 +1,15 @@
 [
+["2027-01-01","I8039","Henricus van Duyse","_FSFTID"],
+["2027-01-01","I8038","Maria van Duyse","_FSFTID"],
+["2027-01-01","I7991","Matthaeus van Duyse","_FSFTID"],
+["2027-01-01","I7989","Elisabeth van den Vivere","_FSFTID"],
+["2027-01-01","I7988","Michael Keppens","_FSFTID"],
+["2027-01-01","I8027","Anna van Goethem","_FSFTID"],
+["2027-01-01","I8017","Anna van Bolsele","_FSFTID"],
+["2027-01-01","I8002","Joanna van Cleemputte","_FSFTID"],
+["2027-01-01","I7987","Judoca Keppens","_FSFTID"],
+["2027-01-01","I8034","Joannes van Duyse","_FSFTID"],
+["2027-01-01","I7985","Elisabeth Boytas","_FSFTID"],
 ["2027-01-01","I8061","Judoca van Duyse","_FSFTID"],
 ["2027-01-01","I8060","Joannes van Duyse","_FSFTID"],
 ["2027-01-01","I8058","Paulus van Duyse","_FSFTID"],
@@ -67,16 +78,5 @@
 ["2026-12-31","I8058","Paulus van Duyse","INDI"],
 ["2026-12-31","I8056","Catharina Ver Braken","PARENTS"],
 ["2026-12-31","I8059","Judoca Duerinck","INDI"],
-["2026-12-31","I8057","Paulus Ver Braken","INDI"],
-["2026-12-31","I8056","Catharina Ver Braken","INDI"],
-["2026-12-31","I8047","Joannes van Duyse","DEAT"],
-["2026-12-31","I8047","Joannes van Duyse","DEAT"],
-["2026-12-31","I8047","Joannes van Duyse","BIRT"],
-["2026-12-31","I8047","Joannes van Duyse","BIRT"],
-["2026-12-31","I8054","Jean Louis Joseph Grenier","INDI"],
-["2026-12-31","I8055","Marie Angélique Guiot","PARENTS"],
-["2026-12-31","I8055","Marie Angélique Guiot","INDI"],
-["2026-12-31","I7903","Antoinette Rouge","NAME"],
-["2026-12-31","I7902","Philippe Ignace Guiot","NOTE-EDIT"],
-["2026-12-31","I8053","Jean Baptiste Poly","PARENTS"]
+["2026-12-31","I8057","Paulus Ver Braken","INDI"]
 ]
