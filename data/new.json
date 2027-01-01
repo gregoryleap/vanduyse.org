@@ -1,4 +1,7 @@
 [
+["2027-01-01","I7937","Jacques Joseph Poly","NOTE-EDIT"],
+["2027-01-01","I7937","Jacques Joseph Poly","DEAT"],
+["2027-01-01","I7937","Jacques Joseph Poly","DEAT"],
 ["2026-12-31","I7903","Antoinette Rouge","_FSFTID"],
 ["2026-12-31","I8053","Jean Baptiste Poly","_FSFTID"],
 ["2026-12-31","I8054","Jean Louis Joseph Grenier","_FSFTID"],
@@ -75,8 +78,5 @@
 ["2026-12-31","I8044","Elisabeth van Duyse","PARENTS"],
 ["2026-12-31","I8010","Franken Duerinck","PARENTS"],
 ["2026-12-31","I8010","Franken Duerinck","INDI"],
-["2026-12-31","I8009","Barbara Duerinck","PARENTS"],
-["2026-12-31","I8009","Barbara Duerinck","INDI"],
-["2026-12-31","I8008","Marinus Duerinck","PARENTS"],
-["2026-12-31","I8008","Marinus Duerinck","INDI"]
+["2026-12-31","I8009","Barbara Duerinck","PARENTS"]
 ]
