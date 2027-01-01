@@ -1,4 +1,13 @@
 [
+["2027-01-01","I8010","Franken Duerinck","_FSFTID"],
+["2027-01-01","I8009","Barbara Duerinck","_FSFTID"],
+["2027-01-01","I8008","Marinus Duerinck","_FSFTID"],
+["2027-01-01","I8007","Christina Duerinck","_FSFTID"],
+["2027-01-01","I8006","Elisabeth Duerinck","_FSFTID"],
+["2027-01-01","I8005","Judoca Duerinck","_FSFTID"],
+["2027-01-01","I8004","Joanna Duerinck","_FSFTID"],
+["2027-01-01","I8046","Joannes Duerinck","_FSFTID"],
+["2027-01-01","I8045","Petrus Duerinck","_FSFTID"],
 ["2027-01-01","I7720","Amelia Verschuere","_FSFTID"],
 ["2027-01-01","I7719","Blondinus De Clercq","_FSFTID"],
 ["2027-01-01","I7718","Leonia De Clercq","_FSFTID"],
@@ -69,14 +78,5 @@
 ["2026-12-31","I8051","Joannes van Duyse","_FSFTID"],
 ["2026-12-31","I8048","Joannes van Duyse","_FSFTID"],
 ["2026-12-31","I8040","Joannes van Duyse","_FSFTID"],
-["2026-12-31","I8036","Henricus van Duyse","_FSFTID"],
-["2026-12-31","I8035","Joannes van Duyse","_FSFTID"],
-["2026-12-31","I8032","Henricus van Duyse","_FSFTID"],
-["2026-12-31","I8030","Petrus van Duyse","_FSFTID"],
-["2026-12-31","I7884","André Lefevre","DEAT"],
-["2026-12-31","I7884","André Lefevre","DEAT"],
-["2026-12-31","I8047","Joannes van Duyse","_FSFTID"],
-["2026-12-31","I8012","Judoca van Mersche","_FSFTID"],
-["2026-12-31","I8011","Bartholomaeus van Duyse","_FSFTID"],
-["2026-12-31","I8061","Judoca van Duyse","PARENTS"]
+["2026-12-31","I8036","Henricus van Duyse","_FSFTID"]
 ]
