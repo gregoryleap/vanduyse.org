@@ -1,4 +1,10 @@
 [
+["2027-01-02","I177","Catherine Doflin","DEAT"],
+["2027-01-02","I176","Henri de Lovinfosse dit Coen","DEAT"],
+["2027-01-02","I7972","Agnès le Maréchal","DEAT"],
+["2027-01-02","I7971","Jean de Villers","DEAT"],
+["2027-01-02","I8065","Mechtilde de Villers","NOTE-EDIT"],
+["2027-01-02","I8065","Mechtilde de Villers","DEAT"],
 ["2027-01-02","I8123","Paschasius Saman","_FSFTID"],
 ["2027-01-02","I8122","Marinus Saman","_FSFTID"],
 ["2027-01-02","I8121","Barbara Saman","_FSFTID"],
@@ -72,11 +78,5 @@
 ["2027-01-02","I660","Catharina Vereecken","BIRT"],
 ["2027-01-02","I660","Catharina Vereecken","BIRT"],
 ["2027-01-02","I8105","Livinus Vereecken","PARENTS"],
-["2027-01-02","I8105","Livinus Vereecken","INDI"],
-["2027-01-02","I8104","Joannes Vereecken","PARENTS"],
-["2027-01-02","I8104","Joannes Vereecken","INDI"],
-["2027-01-02","I8103","Anna Vereecken","PARENTS"],
-["2027-01-02","I8103","Anna Vereecken","INDI"],
-["2027-01-02","I8102","Joannes Vereecken","PARENTS"],
-["2027-01-02","I8102","Joannes Vereecken","INDI"]
+["2027-01-02","I8105","Livinus Vereecken","INDI"]
 ]
